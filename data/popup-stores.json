@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27",
+  "checkedAt": "2026-11-29",
   "events": [
     {
       "id": "mama-2026-seongsu",
@@ -104,6 +104,21 @@
       "source": "https://weverse.io/cortis/notice/41135?hl=ko",
       "publisher": "HYBE · CORTIS Weverse",
       "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "ppulbatu-cookie-haus-2026-gangnam",
+      "names": {
+        "ko": "뿔바투 COOKIE HAUS 팝업",
+        "en": "PPULBATU COOKIE HAUS POP-UP"
+      },
+      "address": "서울특별시 서초구 신반포로 176",
+      "floor": "B1 · 신세계백화점 강남점 특설 행사장",
+      "start": "2026-12-04",
+      "end": "2026-12-13",
+      "hours": "월–목 10:30–20:00 / 금–일 10:30–20:30",
+      "source": "https://weverse.io/txt/notice/41142?hl=ko",
+      "publisher": "TOMORROW X TOGETHER Weverse",
+      "checkedAt": "2026-11-29"
     }
   ]
 }
