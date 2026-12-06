@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-12-07",
   "events": [
     {
       "id": "mama-2026-seongsu",
@@ -119,6 +119,20 @@
       "source": "https://weverse.io/txt/notice/41142?hl=ko",
       "publisher": "TOMORROW X TOGETHER Weverse",
       "checkedAt": "2026-11-29"
+    },
+    {
+      "id": "mymymy-2026-pangyo",
+      "names": {
+        "ko": "마이마이 팝업 · 판교",
+        "en": "MYMYMY Pop-up · Pangyo"
+      },
+      "address": "경기도 성남시 분당구 판교역로146번길 20",
+      "floor": "현대백화점 판교점 5층 캐리마켓 옆",
+      "start": "2026-11-23",
+      "end": "2026-12-07",
+      "source": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00148000&category=event&evntCrdCd=E4802611516736&page=1",
+      "publisher": "현대백화점",
+      "checkedAt": "2026-12-07"
     }
   ]
 }
