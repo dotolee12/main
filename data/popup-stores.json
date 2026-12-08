@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "events": [
     {
       "id": "mama-2026-seongsu",
@@ -148,6 +148,21 @@
       "source": "https://weverse.io/bts/notice/41528?hl=ko",
       "publisher": "HYBE · BTS Weverse",
       "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kuute-mante-2026-seongsu",
+      "names": {
+        "ko": "KUUTE MANTE 팝업 · 성수",
+        "en": "KUUTE MANTE POP-UP · Seongsu"
+      },
+      "address": "서울 성동구 성수이로 97",
+      "floor": "무신사 엠프티 성수 1층",
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "hours": "11:00–21:00",
+      "source": "https://weverse.io/seventeen/notice/41633?hl=ko",
+      "publisher": "HYBE · SEVENTEEN Weverse",
+      "checkedAt": "2026-12-09"
     }
   ]
 }
