@@ -39,6 +39,7 @@
     .status{padding:5px 8px;border-radius:999px;background:rgba(94,190,146,.12);color:#9de0bd;font-size:10px}
     .status.soon{background:rgba(169,138,229,.13);color:#d1bcff}
     .manifesto{padding:19px;border-left:2px solid var(--gold);background:rgba(230,187,120,.045);color:#d9d7e2;font-size:13px;line-height:1.9}
+    .work-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding:11px 12px;border:1px solid rgba(230,187,120,.25);border-radius:12px;background:rgba(230,187,120,.06);text-decoration:none;transition:background .18s,border-color .18s}.work-link:hover{background:rgba(230,187,120,.12);border-color:rgba(230,187,120,.55)}.work-link strong{display:block;color:#fff;font-size:14px}.work-link small{display:block;margin-top:3px;color:var(--muted);font-size:11px;font-weight:500;line-height:1.5}
     .bottom{margin:26px 0 0;text-align:center;color:#7f879c;font-size:11px;line-height:1.8}
     @media(max-width:560px){.projects{grid-template-columns:1fr}.project{min-height:155px}.hero{padding:30px 19px}.section{padding:19px}}
     @media(min-width:700px){.wrap{padding-top:38px}.hero{padding:48px 38px}}
@@ -88,7 +89,10 @@
           <span class="project-icon" aria-hidden="true">🎨</span>
           <h3>창작과 콘텐츠</h3>
           <p>직접 만든 디자인, 이야기, 영상과 그 밖의 창작물을 모아 소개합니다.</p>
-          <span class="project-foot"><span>작품 아카이브</span><span class="status soon">계속 추가</span></span>
+          <a class="work-link" href="https://point-routine.dotolee12.chatgpt.site" target="_blank" rel="noopener noreferrer">
+            <span><strong>point</strong><small>여러 앱의 출석·걷기·미션 적립을 기록하는 웹앱</small></span>
+            <span class="status">웹앱</span>
+          </a>
         </article>
       </div>
     </section>
