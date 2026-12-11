@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-12",
   "events": [
     {
       "id": "mama-2026-seongsu",
@@ -163,6 +163,21 @@
       "source": "https://weverse.io/seventeen/notice/41633?hl=ko",
       "publisher": "HYBE · SEVENTEEN Weverse",
       "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "enhypen-lucky-store-2-2026-yongsan",
+      "names": {
+        "ko": "ENHYPEN THE SIN : PARALLEL WORLD Weverse Lucky Store 2차",
+        "en": "ENHYPEN THE SIN : PARALLEL WORLD Weverse Lucky Store Round 2"
+      },
+      "address": "서울특별시 용산구 한강대로23길 55",
+      "floor": "CGV 용산 아이파크몰 7층 오픈스튜디오",
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "hours": "11:00–20:00",
+      "source": "https://shop.weverse.io/ko/shop/KRW/artists/242/notices/15337",
+      "publisher": "Weverse Global",
+      "checkedAt": "2026-12-12"
     }
   ]
 }
