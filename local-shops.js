@@ -126,6 +126,11 @@
     function brandMarkSvg(brand) {
         var mark = BRAND_MARKS[brand.id];
         if (!mark) return '';
+        if (brand.id === 'gs25') {
+            return '<svg class="local-shop-brand-mark local-shop-brand-wordmark" viewBox="0 0 64 28" role="img" aria-label="GS25">' +
+                '<text x="32" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="-1.1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">' +
+                '<tspan fill="#15945c">GS</tspan><tspan fill="#743d91">25</tspan></text></svg>';
+        }
         var markSize = mark.mark.length > 4 ? 9 : (mark.mark.length > 2 ? 12 : 16);
         var sub = mark.sub ? '<text x="20" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" letter-spacing=".15" fill="' + mark.fg + '">' + mark.sub + '</text>' : '';
         return '<svg class="local-shop-brand-mark" viewBox="0 0 40 40" role="img" aria-label="' + brandName(brand) + '">' +
