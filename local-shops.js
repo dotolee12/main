@@ -135,9 +135,15 @@
         }
         if (brand.id === 'gs25') {
             return '<svg class="local-shop-brand-mark local-shop-brand-wordmark" viewBox="0 0 64 28" role="img" aria-label="GS25">' +
-                '<text x="32" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="-1.1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">' +
-                '<tspan fill="#15945c">GS</tspan><tspan fill="#743d91">25</tspan></text></svg>';
+                '<text x="32" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="-1.1">' +
+                '<tspan fill="#075b91">GS</tspan><tspan fill="#00a4d6">25</tspan></text></svg>';
         }
+        if (brand.id === 'emart24') {
+            return '<svg class="local-shop-brand-mark local-shop-emart24-wordmark" viewBox="0 0 106 34" role="img" aria-label="emart24">' +
+                '<text x="2" y="26" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-1.1">' +
+                '<tspan fill="#f5a51c">e</tspan><tspan fill="#77797d">mart</tspan><tspan fill="#ffb91f">24</tspan></text></svg>';
+        }
+
         var markSize = mark.mark.length > 4 ? 9 : (mark.mark.length > 2 ? 12 : 16);
         var sub = mark.sub ? '<text x="20" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" letter-spacing=".15" fill="' + mark.fg + '">' + mark.sub + '</text>' : '';
         return '<svg class="local-shop-brand-mark" viewBox="0 0 40 40" role="img" aria-label="' + brandName(brand) + '">' +
@@ -147,7 +153,10 @@
     function placeMarkerIcon(item) {
         var brand = brandFor(item);
         var markSvg = brand && brandMarkSvg(brand);
-        if (markSvg) return L.divIcon({className:'local-shop-marker local-shop-brand-marker',html:markSvg,iconSize:[34,34],iconAnchor:[17,17]});
+        if (markSvg) {
+            var markSize = brand.id === 'emart24' ? [80,28] : (brand.id === 'gs25' ? [54,26] : [34,34]);
+            return L.divIcon({className:'local-shop-marker local-shop-brand-marker',html:markSvg,iconSize:markSize,iconAnchor:[markSize[0]/2,markSize[1]/2]});
+        }
         var codes = {HP8:'hospital',PM9:'pharmacy',AT4:'discovery',AD5:'lodging',PK6:'parking'};
         var amenities = {hospital:'hospital',clinic:'hospital',pharmacy:'pharmacy',toilets:'restroom',parking:'parking'};
         var kind = categoryIcon(item) || codes[item.category] ||
