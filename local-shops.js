@@ -99,12 +99,46 @@
         }
         return '';
     }
+    // Brand marks are drawn locally so map pins do not depend on remote logo servers.
+    // These compact wordmarks use each chain's familiar colors; independent stores keep category icons.
+    var BRAND_MARKS = {
+        'olive-young': {mark:'OY', bg:'#16794b', fg:'#ffffff', accent:'#a8d94f'},
+        daiso: {mark:'DAISO', bg:'#ffffff', fg:'#cf2e82', accent:'#1686c7'},
+        'seven-eleven': {mark:'7', sub:'ELEVEN', bg:'#ffffff', fg:'#07824a', accent:'#ef6b25'},
+        cu: {mark:'CU', bg:'#653d99', fg:'#ffffff', accent:'#a78bd0'},
+        gs25: {mark:'GS25', bg:'#ffffff', fg:'#177b55', accent:'#723b8f'},
+        emart24: {mark:'e24', bg:'#ffdf35', fg:'#202020', accent:'#e94c39'},
+        'mega-coffee': {mark:'MGC', bg:'#f5c52e', fg:'#1a2035', accent:'#1a2035'},
+        'compose-coffee': {mark:'C', sub:'COMPOSE', bg:'#f5cf31', fg:'#1a2035', accent:'#1a2035'},
+        'oozy-coffee': {mark:'O', sub:'OOZY', bg:'#f1a52a', fg:'#1a2035', accent:'#1a2035'},
+        'mammoth-coffee': {mark:'M', sub:'MAMMOTH', bg:'#222222', fg:'#ffffff', accent:'#d0a858'},
+        'paik-coffee': {mark:'PAIK', bg:'#ffffff', fg:'#1775bd', accent:'#ef4a45'},
+        'the-venti': {mark:'V', sub:'VENTI', bg:'#5d3188', fg:'#ffffff', accent:'#f3c942'},
+        ediya: {mark:'E', sub:'EDIYA', bg:'#164d82', fg:'#ffffff', accent:'#70b9e7'},
+        'coffee-bean': {mark:'CB', bg:'#4d251a', fg:'#ffffff', accent:'#d5a15d'},
+        twosome: {mark:'A', sub:'TWOSOME', bg:'#842a2c', fg:'#ffffff', accent:'#d9b889'},
+        hollys: {mark:'H', sub:'HOLLYS', bg:'#8a1525', fg:'#ffffff', accent:'#d9ae57'},
+        'coffee-banhada': {mark:'B', sub:'BANHADA', bg:'#4386bd', fg:'#ffffff', accent:'#f1cb54'},
+        starbucks: {mark:'S', bg:'#006241', fg:'#ffffff', accent:'#d4e9e2'},
+        emart: {mark:'e', sub:'emart', bg:'#ffdf35', fg:'#202020', accent:'#1686c7'},
+        'lotte-mart': {mark:'L', sub:'LOTTE MART', bg:'#ffffff', fg:'#d92b35', accent:'#1a2035'}
+    };
+    function brandMarkSvg(brand) {
+        var mark = BRAND_MARKS[brand.id];
+        if (!mark) return '';
+        var markSize = mark.mark.length > 4 ? 9 : (mark.mark.length > 2 ? 12 : 16);
+        var sub = mark.sub ? '<text x="20" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" letter-spacing=".15" fill="' + mark.fg + '">' + mark.sub + '</text>' : '';
+        return '<svg class="local-shop-brand-mark" viewBox="0 0 40 40" role="img" aria-label="' + brandName(brand) + '">' +
+            '<rect x="2" y="2" width="36" height="36" rx="11" fill="' + mark.bg + '" stroke="' + mark.accent + '" stroke-width="2"/>' +
+            '<text x="20" y="' + (mark.sub ? '21' : '25') + '" text-anchor="middle" font-family="Arial,sans-serif" font-size="' + markSize + '" font-weight="800" fill="' + mark.fg + '">' + mark.mark + '</text>' + sub + '</svg>';
+    }
     function placeMarkerIcon(item) {
         var brand = brandFor(item);
-        var brandIcons = { 'olive-young': 'cosmetics', daiso: 'varietyStore' };
+        var markSvg = brand && brandMarkSvg(brand);
+        if (markSvg) return L.divIcon({className:'local-shop-marker local-shop-brand-marker',html:markSvg,iconSize:[34,34],iconAnchor:[17,17]});
         var codes = {HP8:'hospital',PM9:'pharmacy',AT4:'discovery',AD5:'lodging',PK6:'parking'};
         var amenities = {hospital:'hospital',clinic:'hospital',pharmacy:'pharmacy',toilets:'restroom',parking:'parking'};
-        var kind = (brand && brandIcons[brand.id]) || categoryIcon(item) || codes[item.category] ||
+        var kind = categoryIcon(item) || codes[item.category] ||
             (item.osm && amenities[item.osm.amenity]) || 'shopping';
         var symbol = document.createElement('span');
         symbol.className = 'local-shop-category-symbol';
