@@ -126,6 +126,13 @@
     function brandMarkSvg(brand) {
         var mark = BRAND_MARKS[brand.id];
         if (!mark) return '';
+        if (brand.id === 'olive-young') {
+            return '<svg class="local-shop-brand-mark local-shop-olive-symbol" viewBox="0 0 40 40" role="img" aria-label="OLIVE YOUNG">' +
+                '<circle cx="20" cy="20" r="17" fill="#ffffff" stroke="#d9e6dc" stroke-width="1.5"/>' +
+                '<ellipse cx="20" cy="20" rx="8.5" ry="12" fill="#70b83f"/>' +
+                '<ellipse cx="17.5" cy="17" rx="3.1" ry="6.4" transform="rotate(22 17.5 17)" fill="#c4dc55"/>' +
+                '</svg>';
+        }
         if (brand.id === 'gs25') {
             return '<svg class="local-shop-brand-mark local-shop-brand-wordmark" viewBox="0 0 64 28" role="img" aria-label="GS25">' +
                 '<text x="32" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="-1.1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">' +
