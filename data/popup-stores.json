@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-14",
   "events": [
     {
       "id": "mama-2026-seongsu",
@@ -178,6 +178,20 @@
       "source": "https://shop.weverse.io/ko/shop/KRW/artists/242/notices/15337",
       "publisher": "Weverse Global",
       "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "holiday-atelier-2026-daegu",
+      "names": {
+        "ko": "Holiday Atelier 크리스마스마켓 팝업 · 대구",
+        "en": "Holiday Atelier Christmas Market Pop-up · Daegu"
+      },
+      "address": "대구 중구 달구벌대로 2077",
+      "floor": "더현대 대구 지하2층 POP-UP STUDIO C",
+      "start": "2026-11-27",
+      "end": "2026-12-17",
+      "source": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00146000&category=event&evntCrdCd=E4602611517109&page=1",
+      "publisher": "현대백화점",
+      "checkedAt": "2026-12-14"
     }
   ]
 }
