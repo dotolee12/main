@@ -43,19 +43,6 @@
     .bottom{margin:26px 0 0;text-align:center;color:#7f879c;font-size:11px;line-height:1.8}
     @media(max-width:560px){.projects{grid-template-columns:1fr}.project{min-height:155px}.hero{padding:30px 19px}.section{padding:19px}}
     @media(min-width:700px){.wrap{padding-top:38px}.hero{padding:48px 38px}}
-  #open-hangul{width:100%;text-align:left;cursor:pointer;font:inherit}
-    #open-hangul .status{white-space:nowrap}
-    #hangul{width:min(540px,94vw);max-height:90dvh;padding:0;border:1px solid #615578;border-radius:22px;background:#191a30;color:white;word-break:keep-all}
-    #hangul::backdrop{background:#070918cc}
-    #hangul header{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:#23223d;color:#ffd28e;font:bold 11px system-ui;letter-spacing:1.6px;position:sticky;top:0}
-    #hangul button{background:#353452;color:white;border:1px solid #706788;border-radius:12px;padding:10px 14px;cursor:pointer;font:inherit}
-    #hangul button:hover{border-color:#ffd28e}
-    #hangul article{padding:22px}
-    #hangul p{font-size:15px;line-height:1.8;color:#d0d5ea}
-    #hangul fieldset{margin:24px 0 0;padding:16px;border:1px solid #514c6a;border-radius:16px;text-align:center;background:#121426}
-    #hangul legend,#hangul output{color:#ffd28e;font-size:14px}
-    #hangul output{display:block;margin-top:14px;line-height:1.6}
-    #hangul b{display:inline-block;background:#126659;border:2px solid white;border-radius:8px;padding:6px 22px;font-size:32px;letter-spacing:5px}
   </style>
 </head>
 <body>
@@ -96,10 +83,10 @@
           <span class="project-icon" aria-hidden="true">💡</span>
           <h3>아이디어와 실험</h3>
           <p>작은 불편에서 시작한 도구, AI 활용 실험, 새로운 서비스 구상을 기록합니다.</p>
-          <button type="button" class="work-link" id="open-hangul" aria-haspopup="dialog">
-            <span><strong>길로아 한글 탐험</strong><small>거리의 간판과 메뉴판으로 배우는 한국어</small></span>
-            <span class="status soon">체험하기 →</span>
-          </button>
+          <a class="work-link" href="../hangul/" target="_blank" rel="noopener noreferrer">
+            <span><strong>길로아 한글 탐험</strong><small>가나다부터 받침까지 · 글자를 조합하고 발음 듣기</small></span>
+            <span class="status">학습하기 ↗</span>
+          </a>
         </article>
         <article class="project">
           <span class="project-icon" aria-hidden="true">🎨</span>
@@ -121,38 +108,6 @@
 
     <p class="bottom">GILOA · 길로아 아저씨의 작업실<br>작은 생각을 만들고, 세상과 연결합니다.</p>
   </main>
-  <dialog id="hangul" aria-labelledby="hangul-title">
-    <header>GILOA · EXPLORE KOREAN<form method="dialog"><button aria-label="닫기 / Close">✕</button></form></header>
-    <article>
-      <h2 id="hangul-title">길로아 한글 탐험</h2>
-      <p>지하철에서 내려 처음으로 ‘출구’라는 두 글자를 읽어 낸 순간을 상상해 보세요. 이제 어느 역에 가도 스스로 나가는 길을 찾을 수 있어요.</p>
-      <p>저는 길로아로 걸은 길을 기록하다가 이런 생각이 들었어요. “내가 매일 지나는 거리도 누군가의 첫 한국어 교실이 될 수 있지 않을까?”</p>
-      <p>그래서 제가 직접 찍은 사진으로 한글을 배우는 실험을 시작합니다. 골목의 ‘약국’을 한 글자씩 읽고, 분식집 메뉴판에서 ‘김밥’을 찾아 “김밥 한 줄 주세요”까지 말해 보는 여행이에요.</p>
-      <fieldset>
-        <legend>첫 번째 미션 · At the station</legend>
-        <p>지하철역에서 이 표지판을 만났어요.</p>
-        <b>출구</b>
-        <p>출(chul) + 구(gu)<br>What does this sign mean?</p>
-        <button data-hint="입구 (ipgu) means entrance. Try again!">Entrance</button>
-        <button data-hint="정답이에요! 출구 means exit. “출구가 어디예요?” means “Where is the exit?”">Exit</button>
-        <output aria-live="polite"></output>
-      </fieldset>
-    </article>
-  </dialog>
-  <script>
-    const lesson = document.getElementById('hangul');
-    document.getElementById('open-hangul').onclick = () => {
-      lesson.querySelector('output').value = '';
-      lesson.showModal();
-      lesson.scrollTop = 0;
-    };
-    lesson.querySelectorAll('[data-hint]').forEach(button => {
-      button.onclick = () => {
-        const feedback = lesson.querySelector('output');
-        feedback.value = button.dataset.hint;
-        feedback.scrollIntoView({block:'nearest'});
-      };
-    });
-  </script>
+  
 </body>
 </html>
