@@ -1,0 +1,77 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>한글 탐험 · GILOA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0,#272342,transparent 52%),#101222;color:#faf8ff;font:16px/1.55 system-ui,sans-serif;word-break:keep-all}main{max-width:1220px;margin:auto;padding:22px 4vw 70px}header,nav,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #ffffff22;padding-bottom:18px}a,small{color:#ffcf89;letter-spacing:1px;text-decoration:none;font-weight:700}h1{font-size:clamp(30px,4vw,48px);margin:26px 0 0}p{margin:6px 0 18px;color:#c6c8e2}button,select,input{font:inherit;background:#292c47;color:inherit;border:1px solid #414563;border-radius:12px;padding:10px 15px;cursor:pointer}button:hover,button:focus-visible{border-color:#ffcf89}button[aria-pressed=true],.play{background:#ffcf89;color:#211830;font-weight:800}nav{margin:24px 0 16px}section{display:grid;grid-template-columns: 4fr 5fr;gap:18px;align-items:start}article,details{background:#1a1d33;border:1px solid #383952;border-radius:22px;padding:clamp(16px,2.3vw,32px);min-width:0}article:first-child{position:sticky;top:10px;text-align:center;background:linear-gradient(145deg,#39345d,#1a1d33 67%)}#big{font-size:clamp(100px,11vw,155px);font-weight:750;line-height:1.3}#roman{color:#ffcf89;font-size:23px}#tips{text-align:left;margin-top:18px}#tips div{padding:9px 0;border-top:1px solid #ffffff18;color:#e2e2f7}strong{color:#9ee8d8}h2{font-size:21px;margin:0 0 12px}.center{justify-content:center;margin-top:12px}.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(54px,1fr));gap:7px;margin:10px 0 20px}.keys button{font-size:23px;padding:8px 0}.keys span{display:block;font-size:12px;opacity:.85}input{width:105px;cursor:text}#msg{font-size:14px;color:#ffdda9}select{max-width:100%;font-size:14px}summary{cursor:pointer}details{margin-top:18px}details p{margin:12px 0}form{margin-bottom:20px}#parts{margin:8px 0;color:#a4ebdf} @media(max-width:800px){section{display:flex;flex-direction:column}article{width:100%}article:first-child{position:static}nav button{padding:9px;font-size:14px}#big{font-size:88px}#preview{position:sticky;top:0;background:#292c47;padding:10px;border-radius:10px;z-index:2}header{font-size:13px}.keys{grid-template-columns:repeat(5,1fr)}}
+</style>
+<main><header><a href="../me/">← GILOA · 작업실</a><button id="lang">English</button></header>
+<h1>한글 탐험</h1><p id="intro"></p><nav></nav>
+<section><article><small>GILOA　/　SOUND LAB</small><div id="big">가</div><div id="roman"></div><div id="parts"></div>
+<div class="row center"><button id="hear" class="play"></button><button id="slow"></button><button id="repeat">↻ ×3</button></div>
+<div class="row center"><select id="voice" aria-label="한국어 음성 Korean voice"></select></div>
+<div role="status" id="msg"></div><div id="tips"></div>
+<div class="row center"><button id="prev"></button><button id="next"></button></div></article>
+<article><form class="row"><input aria-label="한 글자 One syllable" placeholder="예) 된" maxlength="3"><button id="go"></button><span id="err" role="alert"></span></form><h2 id="title"></h2><p id="help"></p><div id="board"></div></article></section>
+<details><summary id="note"></summary><p id="info"></p><p>옷 [옫] → 옷이 [오시]　·　국물 [궁물]　·　학교 [학꾜]　·　좋다 [조타]　·　같이 [가치]</p></details></main>
+<script>
+const $=s=>document.querySelector(s), L='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', V='ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ', T='–ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ'
+const initial='g kk n d tt r m b pp s ss · j jj ch k t p h'.split(' '), vowel='a ae ya yae eo e yeo ye o wa wae oe yo u wo we wi yu eu ui i'.split(' '), end='· k k k n n n t l k m l l l p l m p p t t ng t t k t p t'.split(' ')
+const startTips=[
+'혀 뒤를 입천장에 붙였다 떼세요.|Release the back of your tongue from the soft palate.',
+'ㄱ 자리에 힘을 주고 바람을 줄여요.|Tense like ㄱ with very little air.',
+'혀끝을 윗잇몸에 붙이고 코로 울려요.|Touch the ridge behind your upper teeth and hum through your nose.',
+'혀끝을 윗잇몸에 댔다 떼요.|Release your tongue from behind the upper teeth.',
+'ㄷ 자리에 힘을 주고 짧게 떼요.|Make a tight ㄷ with little air.',
+'혀끝으로 윗잇몸을 한 번 가볍게 쳐요.|Tap the ridge behind the upper teeth once.',
+'입술을 닫고 코로 울려요.|Close your lips and hum.',
+'두 입술을 붙였다 떼요.|Press your lips together and release.',
+'입술을 단단히 모았다 바람을 적게 내요.|Release tightly pressed lips with little air.',
+'혀와 윗잇몸 사이로 바람을 보내요.|Let air hiss through a narrow gap near the upper gums.',
+'혀에 힘을 주고 좁은 틈으로 마찰음을 내요.|Make a tense, focused hiss.',
+'첫소리 ㅇ은 소리가 없어요. 모음부터 시작해요.|Start directly with the vowel. Initial ㅇ is silent.',
+'혀 앞쪽을 입천장 앞에 붙였다 마찰을 내며 떼요.|Release the front of your tongue with a brief hiss.',
+'ㅈ처럼 하되 힘을 주고 바람을 줄여요.|Make a tense ㅈ with very little air.',
+'ㅈ보다 바람을 세게 내보내요.|Add a strong puff of air to ㅈ.',
+'ㄱ처럼 혀 뒤를 떼며 바람을 세게 내요.|Release ㄱ with a puff of air.',
+'ㄷ처럼 혀끝을 떼며 바람을 세게 내요.|Release ㄷ with a puff of air.',
+'입술을 떼며 바람을 세게 내요.|Release both lips with a puff of air.',
+'목에서 가볍게 숨을 내쉬어요.|Breathe out gently through your throat.']
+const midTips=['입을 크게 열고 혀를 낮춰요.|Open wide and lower your tongue.','혀를 앞에 두고 ㅔ보다 조금 더 열어요.|Keep the tongue forward, slightly more open than ㅔ.','이→아','이→애','입술을 둥글게 모으지 말고 턱을 내려요.|Lower your jaw without rounding your lips.','입을 살짝 열고 혀 앞쪽을 올려요.|Raise the front of your tongue with lips slightly open.','이→어','이→에','입술을 둥글게 모아 앞으로 내밀어요.|Round your lips and push them forward.','오→아','오→애','우→에','이→오','오보다 입술을 더 좁히고 혀 뒤를 높여요.|Round more tightly than ㅗ and raise the back of your tongue.','우→어','우→에','우→이','이→우','입술을 펴고 혀 뒤쪽을 높여요.|Keep lips unrounded and raise the back of your tongue.','으→이','입꼬리를 옆으로 펴고 혀 앞을 높여요.|Spread your lips and lift the front of your tongue.']
+const finalTips={k:'혀 뒤로 공기를 막고 멈춰요.|Stop with the back of your tongue raised.',n:'혀끝을 윗잇몸에 붙여 코로 울려요.|Touch the upper gum ridge and hum.',t:'혀끝을 윗잇몸에 붙인 채 멈춰요.|Stop with the tongue against the upper gum ridge.',l:'혀끝을 윗잇몸에 붙이고 혀 옆으로 소리를 내요.|Keep the tip up and let sound pass around the sides.',m:'입술을 닫고 코로 울려요.|Close your lips and hum.',p:'입술을 닫은 채 멈춰요.|Stop with lips closed.',ng:'혀 뒤를 올리고 코로 울려요.|Raise the back of your tongue and hum.'}
+
+let en=false,mode=0,ch='가',list=[],syn=window.speechSynthesis,voices=[],seq=0
+const tr=(a,b)=>en?b:a, tx=s=>s.split('|')[+en]||s, compose=(i,j,k)=>String.fromCharCode(44032+i*588+j*28+k), split=c=>{let n=c.charCodeAt(0)-44032;return [Math.floor(n/588),Math.floor(n%588/28),n%28]}
+function sound(c){let [i,j,k]=split(c),v=j===19&&i!==11?20:j;return [compose(i,v,T.indexOf(({k:'ㄱ',n:'ㄴ',t:'ㄷ',l:'ㄹ',m:'ㅁ',p:'ㅂ',ng:'ㅇ'})[end[k]]||'–')),(i===11?'':initial[i])+vowel[v]+(k?end[k]:'')]}
+const sets=['가나다라마바사아자차카타파하','아야어여오요우유으이애얘에예와왜외워웨위의','가까카다따타바빠파사싸자짜차쓰쯔','감된훗각간갇갈갑강꽃밖읽값삶닭','가감된훗쓰쯔']
+function choose(c,scroll=true){ch=c;render();speak();if(scroll&&matchMedia('(max-width:800px)').matches)$('article').scrollIntoView({block:'start'})}
+function button(parent,label,action,active,sub=''){let b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',active);if(sub){let s=document.createElement('span');s.textContent=sub;b.append(s)}b.onclick=action;parent.append(b)}
+function render(){
+let [i,j,k]=split(ch),[read,rom]=sound(ch)
+$('html').lang=tr('ko','en');$('h1').textContent=tr('한글 탐험','Explore Hangul');$('#lang').textContent=tr('English','한국어')
+$('#intro').textContent=tr('글자를 눌러 듣고 따라 해 보세요. 직접 조합하면 한글 11,172자를 모두 연습할 수 있어요.','Pick a syllable to hear it. Build any of the 11,172 modern Hangul syllables.')
+let titles=tr(['가나다','모음','된소리·거센소리','받침','직접 조합'],['Basics','Vowels','Tense & aspirated','Finals','Build'])
+$('nav').replaceChildren();titles.forEach((x,m)=>button($('nav'),x,()=>{mode=m;choose(m===4?ch:sets[m][0],false)},mode===m))
+$('#big').textContent=ch;$('#roman').textContent='['+read+']  ·  '+rom;$('#parts').textContent=[L[i],V[j],...(k?[T[k]]:[])].join(' + ')
+let mid=midTips[j];if(mid.includes('→'))mid+=tr('를 한 음절로 빠르게 이어요.',' · Glide smoothly in one beat.')
+if(i!==11&&j===19)mid=tr('자음 뒤의 ㅢ는 ㅣ로 읽어요.','After a consonant, read ㅢ as ㅣ.')
+let labels=tr(['첫소리','모음','받침'],['Initial','Vowel','Final'])
+let tips=[tx(startTips[i]),tx(mid),k?tx(finalTips[end[k]])+('ktp'.includes(end[k])?tr(' 끝에 ‘으’를 붙이지 않아요.',' Do not release or add a vowel.'):''):tr('모음에서 끝내요.','End on the vowel.')]
+$('#tips').replaceChildren();tips.forEach((tip,n)=>{let d=document.createElement('div'),s=document.createElement('strong');s.textContent=labels[n]+' '+[L[i],V[j],T[k]][n]+'  ';d.append(s,tip);$('#tips').append(d)})
+for(let [id,a,b] of [['hear','▶ 듣기','▶ Listen'],['slow','느리게','Slow'],['prev','← 이전','← Back'],['next','다음 →','Next →'],['go','한 글자 찾기','Find a syllable'],['note','낱글자와 단어 속 발음은 어떻게 다를까요?','How do sounds change in words?'],['info','대괄호는 한 글자를 따로 읽을 때의 대표 발음이고 영문은 읽기 힌트예요. 겹받침은 단어에 따라 달라질 수 있어요. ㅚ는 흔히 [웨]처럼 들려요. 단어에서는 뒤의 소리에 따라 발음이 바뀌기도 해요.','Brackets show a typical isolated reading. Latin letters are hints. Complex finals vary by word. ㅚ often sounds like 웨. Sounds can change across syllables.']])$('#'+id).textContent=tr(a,b)
+$('#title').textContent=titles[mode];$('#help').textContent=tr(['가부터 하까지 첫소리를 바꿔 보세요.','첫소리 ㅇ은 묵음이에요. 입 모양에 집중해 보세요.','손바닥을 입 앞에 대고 가·까·카의 바람을 비교하세요.','받침은 글자 아래에 써요. 훗의 ㅅ은 끝에서 ㄷ으로 들려요.','각 줄에서 하나씩 골라 보세요. – 는 받침 없음이에요.'],['Change the first sound from 가 to 하.','Initial ㅇ is silent. Focus on lip shape.','Hold your palm near your lips. Compare the air in 가, 까 and 카.','Final consonants sit below the vowel. The ㅅ in 훗 ends like ㄷ.','Pick one per row. – means no final.'])[mode]
+let board=$('#board');board.replaceChildren();list=mode===4?Array.from(T,(_,n)=>compose(i,j,n)):[...sets[mode]]
+function grid(){let d=document.createElement('div');d.className='keys';board.append(d);return d}
+if(mode===4){let preview=document.createElement('button');preview.id='preview';preview.textContent='▶ '+ch+'  ['+read+']  '+rom;preview.onclick=()=>choose(ch);board.append(preview,document.createElement('br'));[L,V,T].forEach((str,n)=>{board.append(labels[n]);let d=grid();[...str].forEach((x,q)=>button(d,x,()=>{let parts=[i,j,k];parts[n]=q;choose(compose(...parts),false)},[i,j,k][n]===q,[initial,vowel,end][n][q]))})}
+else{let d=grid();list.forEach(x=>button(d,x,()=>choose(x),x===ch,sound(x)[1]))}
+$('#err').textContent='';$('#msg').textContent='';voiceList()
+}
+function voiceList(){let s=$('#voice'),v=s.value;voices=syn?syn.getVoices().filter(x=>/^ko(-|_|$)/i.test(x.lang)):[];s.replaceChildren(new Option(tr('한국어 기본 음성','Korean · Default'),''));voices.forEach(x=>s.add(new Option(x.name,x.voiceURI)));s.value=voices.some(x=>x.voiceURI===v)?v:'';if(!voices.length)$('#msg').textContent=tr('한국어 음성이 없으면 기기에서 한국어 음성을 설치해 주세요.','If silent, install a Korean voice on your device.')}
+function speak(rate=.86,count=1){
+let n=++seq,m=$('#msg');if(!syn||!window.SpeechSynthesisUtterance){m.textContent=tr('이 브라우저는 음성을 지원하지 않아요.','Speech is unavailable in this browser.');return}
+syn.cancel();let run=()=>{if(n!==seq)return;let u=new SpeechSynthesisUtterance(sound(ch)[0]);u.lang='ko-KR';u.rate=rate;let v=voices.find(x=>x.voiceURI===$('#voice').value)||voices[0];if(v)u.voice=v
+u.onstart=()=>{if(n===seq)m.textContent=tr('재생 중','Playing')};u.onend=()=>{if(n!==seq)return;m.textContent='';if(--count>0)setTimeout(run,460)};u.onerror=()=>{if(n===seq)m.textContent=tr('재생 실패 · 기기의 한국어 음성을 확인해 주세요.','Playback failed. Check your Korean voice settings.')};syn.speak(u)};run()}
+if(syn)syn.onvoiceschanged=voiceList
+$('#voice').onchange=()=>speak();$('#hear').onclick=()=>speak();$('#slow').onclick=()=>speak(.55);$('#repeat').onclick=()=>speak(.78,3)
+$('#lang').onclick=()=>{en=!en;render()}
+for(let sign of [-1,1])$(sign<0?'#prev':'#next').onclick=()=>choose(list[(list.indexOf(ch)+sign+list.length)%list.length],false)
+$('form').onsubmit=e=>{e.preventDefault();let x=$('input').value.trim().normalize();if(!/^[가-힣]$/.test(x)){$('#err').textContent=tr('감처럼 한 글자를 입력하세요.','Enter one block, e.g. 감.');return}mode=4;choose(x)}
+window.addEventListener('pagehide',()=>{seq++;syn?.cancel()});render()
+</script></html>
