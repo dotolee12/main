@@ -7,6 +7,7 @@ main{overflow-wrap:anywhere}button{max-width:100%}#lang{font-weight:700;color:#f
 <h1>한글 탐험</h1><p id="intro"></p><nav></nav>
 <section><article><small>GILOA　/　한글</small><div id="big">가</div><div id="roman"></div><div id="parts"></div>
 <div class="row center"><button id="hear" class="play"></button><button id="slow"></button><button id="repeat">↻ ×3</button></div>
+<div class="row center"><label>⏱ <select id="speed" aria-label="×"><option value="0.4" >0.4×</option><option value="0.5" >0.5×</option><option value="0.65" selected>0.65×</option><option value="0.85" >0.85×</option><option value="1" >1×</option></select></label><button id="pair"></button><button id="phrase">▶ 높은 담 · 땀이 나요</button></div>
 <div class="row center"><select id="voice" aria-label="한국어 음성 Korean voice"></select></div>
 <div role="status" id="msg"></div><div id="tips"></div>
 <div class="row center"><button id="prev"></button><button id="next"></button></div></article>
@@ -833,11 +834,20 @@ function tx(s){
 }
 const compose=(i,j,k)=>String.fromCharCode(44032+i*588+j*28+k), split=c=>{let n=c.charCodeAt(0)-44032;return [Math.floor(n/588),Math.floor(n%588/28),n%28]}
 function sound(c){let [i,j,k]=split(c),v=j===19&&i!==11?20:j;return [compose(i,v,T.indexOf(({k:'ㄱ',n:'ㄴ',t:'ㄷ',l:'ㄹ',m:'ㅁ',p:'ㅂ',ng:'ㅇ'})[end[k]]||'–')),(i===11?'':initial[i])+vowel[v]+(k?end[k]:'')]}
-const sets=['가나다라마바사아자차카타파하','아야어여오요우유으이애얘에예와왜외워웨위의','가까카다따타바빠파사싸자짜차쓰쯔','감된훗각간갇갈갑강꽃밖읽값삶닭','가감된훗쓰쯔']
+const sets=['가나다라마바사아자차카타파하','아야어여오요우유으이애얘에예와왜외워웨위의','가까카다따타담땀탐바빠파사싸자짜차쓰쯔','감담땀된훗각간갇갈갑강꽃밖읽값삶닭','가감된훗쓰쯔']
 function choose(c,scroll=true){ch=c;render();speak();if(scroll&&matchMedia('(max-width:800px)').matches)$('article').scrollIntoView({block:'start'})}
 function button(parent,label,action,active,sub=''){let b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',active);if(sub){let s=document.createElement('span');s.textContent=sub;b.append(s)}b.onclick=action;parent.append(b)}
+function contrast(c){
+ const [i,j,k]=split(c)
+ const group=[[0,1,15],[3,4,16],[7,8,17],[9,10],[12,13,14]].find(row=>row.includes(i))
+ return group?group.slice(0,2).map(n=>compose(n,j,k)):[]
+}
 function render(){
 let [i,j,k]=split(ch),[read,rom]=sound(ch)
+const pair=contrast(ch)
+$('#pair').hidden=!pair.length
+$('#pair').textContent='▶ '+pair.join(' ↔ ')
+$('#phrase').hidden=!pair.includes('담')
 $('html').lang=lang;$('h1').textContent=tr('한글 탐험','Explore Hangul');document.title=$('h1').textContent+' · GILOA'
 $('header a').textContent='← GILOA · '+tr('작업실','Studio')
 $('#repeat').ariaLabel=tr('3회 반복','Repeat three times')
@@ -865,12 +875,41 @@ else{let d=grid();list.forEach(x=>button(d,x,()=>choose(x),x===ch,sound(x)[1]))}
 $('#err').textContent='';$('#msg').textContent='';voiceList()
 }
 function voiceList(){let s=$('#voice'),v=s.value;voices=syn?syn.getVoices().filter(x=>/^ko(-|_|$)/i.test(x.lang)):[];s.replaceChildren(new Option(tr('한국어 기본 음성','Korean · Default'),''));voices.forEach(x=>s.add(new Option(x.name,x.voiceURI)));s.value=voices.some(x=>x.voiceURI===v)?v:'';if(!voices.length)$('#msg').textContent=tr('한국어 음성이 없으면 기기에서 한국어 음성을 설치해 주세요.','If silent, install a Korean voice on your device.')}
-function speak(rate=.86,count=1){
-let n=++seq,m=$('#msg');if(!syn||!window.SpeechSynthesisUtterance){m.textContent=tr('이 브라우저는 음성을 지원하지 않아요.','Speech is unavailable in this browser.');return}
-syn.cancel();let run=()=>{if(n!==seq)return;let u=new SpeechSynthesisUtterance(sound(ch)[0]);u.lang='ko-KR';u.rate=rate;let v=voices.find(x=>x.voiceURI===$('#voice').value)||voices[0];if(v)u.voice=v
-u.onstart=()=>{if(n===seq)m.textContent=tr('재생 중','Playing')};u.onend=()=>{if(n!==seq)return;m.textContent='';if(--count>0)setTimeout(run,460)};u.onerror=()=>{if(n===seq)m.textContent=tr('재생 실패 · 기기의 한국어 음성을 확인해 주세요.','Playback failed. Check your Korean voice settings.')};syn.speak(u)};run()}
+const speed=()=>Number($('#speed').value)
+function speak(rate=speed(),count=1,items=Array(count).fill(ch)){
+ const n=++seq,m=$('#msg')
+ if(!syn||!window.SpeechSynthesisUtterance){m.textContent=tr('이 브라우저는 음성을 지원하지 않아요.','Speech is unavailable in this browser.');return}
+ syn.cancel()
+ let index=0
+ const v=voices.find(x=>x.voiceURI===$('#voice').value)||voices[0]
+ function run(){
+  if(n!==seq)return
+  const item=items[index++],single=item.length===1
+  const u=new SpeechSynthesisUtterance(single?sound(item)[0]:item)
+  u.lang='ko-KR';u.rate=rate
+  if(v)u.voice=v
+  // In practice mode reinforce the difference in vowel onset pitch.
+  if(single&&contrast(item).length){
+   const onset=L[split(item)[0]]
+   if('ㄲㄸㅃㅆㅉ'.includes(onset))u.pitch=1.12
+   else if('ㄱㄷㅂㅈ'.includes(onset))u.pitch=.94
+  }
+  u.onstart=()=>{if(n===seq)m.textContent=tr('재생 중','Playing')+' · '+item}
+  u.onend=()=>{if(n!==seq)return;m.textContent='';if(index<items.length)setTimeout(run,650)}
+  u.onerror=()=>{if(n===seq)m.textContent=tr('재생 실패 · 기기의 한국어 음성을 확인해 주세요.','Playback failed. Check your Korean voice settings.')}
+  syn.speak(u)
+ }
+ run()
+}
 if(syn)syn.onvoiceschanged=voiceList
-$('#voice').onchange=()=>speak();$('#hear').onclick=()=>speak();$('#slow').onclick=()=>speak(.55);$('#repeat').onclick=()=>speak(.78,3)
+$('#voice').onchange=()=>speak()
+$('#hear').onclick=()=>speak()
+$('#slow').onclick=()=>speak(Math.max(.3,speed()*.65))
+$('#repeat').onclick=()=>speak(speed(),3)
+$('#pair').onclick=()=>{const pair=contrast(ch);if(pair.length)speak(speed(),1,[...pair,...pair])}
+$('#phrase').onclick=()=>speak(speed(),1,['높은 담','땀이 나요'])
+$('#speed').onchange=()=>{try{localStorage.setItem('giloa.hangul.rate',$('#speed').value)}catch{}speak()}
+try{const savedRate=localStorage.getItem('giloa.hangul.rate');if(['0.4','0.5','0.65','0.85','1'].includes(savedRate))$('#speed').value=savedRate}catch{}
 menu.onchange=()=>{lang=menu.value;try{localStorage.setItem('giloa.hangul.language',lang)}catch{}render()}
 for(let sign of [-1,1])$(sign<0?'#prev':'#next').onclick=()=>choose(list[(list.indexOf(ch)+sign+list.length)%list.length],false)
 $('form').onsubmit=e=>{e.preventDefault();let x=$('input').value.trim().normalize();if(!/^[가-힣]$/.test(x)){$('#err').textContent=tr('감처럼 한 글자를 입력하세요.','Enter one block, e.g. 감.');return}mode=4;choose(x)}
