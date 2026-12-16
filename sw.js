@@ -144,6 +144,19 @@ self.addEventListener("fetch", function(event) {
 
   if (url.origin !== self.location.origin) return;
   if (event.request.mode === "navigate") {
+    // Keep standalone pages separate from the offline map shell.
+    const pagePath = url.pathname.slice(new URL(self.registration.scope).pathname.length);
+    if (/^(me|hangul)(?:\/(?:index\.html)?)?$/.test(pagePath)) {
+      const pageKey = new URL(pagePath.split("/")[0] + "/", self.registration.scope).href;
+      event.respondWith(fetch(event.request, {cache:"no-cache"}).then(function(response) {
+        if (response.ok && /text\/html/i.test(response.headers.get("content-type") || "")) {
+          const copy = response.clone();
+          event.waitUntil(caches.open(APP_CACHE).then(cache => cache.put(pageKey, copy)).catch(() => {}));
+        }
+        return response;
+      }).catch(() => caches.open(APP_CACHE).then(cache => cache.match(pageKey)).then(cachedResponseOrError)));
+      return;
+    }
     event.respondWith(caches.open(APP_CACHE).then(function(cache) {
       return fetchWithTimeout(event.request, 3500).then(function(response) {
         requireSuccessfulResponse(response);
