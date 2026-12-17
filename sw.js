@@ -146,8 +146,8 @@ self.addEventListener("fetch", function(event) {
   if (event.request.mode === "navigate") {
     // Keep standalone pages separate from the offline map shell.
     const pagePath = url.pathname.slice(new URL(self.registration.scope).pathname.length);
-    if (/^(me|hangul)(?:\/(?:index\.html)?)?$/.test(pagePath)) {
-      const pageKey = new URL(pagePath.split("/")[0] + "/", self.registration.scope).href;
+    if (pagePath === "hangul/level.html" || /^(me|hangul)(?:\/(?:index\.html)?)?$/.test(pagePath)) {
+      const pageKey = new URL(pagePath === "hangul/level.html" ? pagePath : pagePath.split("/")[0] + "/", self.registration.scope).href;
       event.respondWith(fetch(event.request, {cache:"no-cache"}).then(function(response) {
         if (response.ok && /text\/html/i.test(response.headers.get("content-type") || "")) {
           const copy = response.clone();
