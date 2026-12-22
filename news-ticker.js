@@ -1,7 +1,7 @@
 /* GILOA News ticker — isolated module; does not touch map/GPS/storage state. */
 (function () {
   "use strict";
-  var API_URL = "https://YOUR-CLOUDFLARE-WORKER.workers.dev/api/news";
+  var API_URL = "https://fancy-king-3c9f.dotolee12.workers.dev/api/news";
   var COPY = {
     ko: { label: "NEWS", loading: "뉴스를 불러오는 중…", setup: "뉴스 서버 연결을 준비 중입니다.", error: "뉴스를 불러오지 못했어요. 잠시 후 다시 시도합니다.", empty: "표시할 뉴스가 없습니다.", pause: "뉴스 스크롤 일시 정지", resume: "뉴스 스크롤 재생" },
     en: { label: "NEWS", loading: "Loading headlines…", setup: "News service setup is pending.", error: "Headlines unavailable. Retrying shortly.", empty: "No headlines available.", pause: "Pause headlines", resume: "Resume headlines" },
