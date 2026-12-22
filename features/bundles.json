@@ -176,6 +176,10 @@
         {
           "path": "features/explore/bike-parking.js",
           "role": "자전거 탑승 후 도보 전환 주차 후보 자동 기억·기기 내 저장·확인"
+        },
+        {
+          "path": "news-ticker.js",
+          "role": "네이버 뉴스 헤드라인 무한 스크롤·다국어 UI"
         }
       ]
     },
@@ -277,6 +281,10 @@
         {
           "path": "features/explore/nearby-tools.css",
           "role": "탐험과 소지품 패널·메뉴 디자인"
+        },
+        {
+          "path": "news-ticker.css",
+          "role": "네이버 뉴스 헤드라인 띠 디자인"
         }
       ]
     },
