@@ -490,7 +490,7 @@
     },
     {
       "path": "features/news/news-ticker.js",
-      "role": "네이버 뉴스 서버 연결·왼쪽 스크롤·다국어 UI·안전한 원문 링크"
+      "role": "네이버 뉴스 서버 연결·왼쪽 스크롤·다국어 UI 및 제목 자동 번역·안전한 원문 링크"
     },
     {
       "path": "features/news/news-ticker.css",
