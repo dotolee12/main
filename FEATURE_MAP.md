@@ -71,6 +71,7 @@
 | GPX 추출·가져오기·저장 경로·GPX에 포함된 사진 | `features/gpx/routes.js`, `features/gpx/routes.css` | 발급 ID 제한은 `gpx-access.js`, `features/gpx/access.css` |
 | 여행 ZIP·경로와 사진 연결 | `trip-share.js`, `features/gpx/trip-presentation.css` | `gpx-access.js`, 일반 사진 저장소 |
 | 시작 동의·위치 사용·자동 기록 시작 | `privacy-policy.js`, `features/common/lifecycle.js` | `features/gps/recording.js`, `features/gps/location-disclosure.css` |
+| 네이버 뉴스·헤드라인·스크롤 | `features/news/news-ticker.js`, `features/news/news-ticker.css` | 독립 Cloudflare 뉴스 API, 원문 제목과 기사 링크; 15분 새로고침 |
 | 음악·길로 인사 음성 | `startup-music.js` | `features/common/scripts-and-footer.html`, `features/map/map-and-controls.html` |
 | 이야기·챕터 목록·이어 읽기·첫 만남·튜토리얼 | `features/onboarding/story-and-tutorial.js`, `tutorial.js` | `features/onboarding/story.html`, `features/onboarding/*.css`, `tutorial.css` |
 | 언어·번역·외국어 | `features/i18n/languages.js`, `features/i18n/early-ui.js`, `features/i18n/static-ui.js` | 각 독립 기능 파일의 `TEXT`·`I18N`。한국어·영어·일본어·중국어 유지 |

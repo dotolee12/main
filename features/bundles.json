@@ -487,6 +487,14 @@
     {
       "path": "data/popup-stores.json",
       "role": "공식 출처·확인일·기간·주소를 가진 수동 검증 팝업 목록"
+    },
+    {
+      "path": "features/news/news-ticker.js",
+      "role": "네이버 뉴스 서버 연결·왼쪽 스크롤·다국어 UI·안전한 원문 링크"
+    },
+    {
+      "path": "features/news/news-ticker.css",
+      "role": "뉴스 띠 디자인·일시정지·움직임 감소 지원"
     }
   ]
 }
