@@ -1,0 +1,24 @@
+/* GILOA NEWS ticker: dark navy + sky blue brand palette */
+.giloa-news-ticker {
+  position: fixed; z-index: 640; top: calc(env(safe-area-inset-top, 0px) + 43px);
+  left: 8px; right: 8px; height: 34px; display: flex; align-items: center; gap: 10px;
+  padding: 0 9px; border: 1px solid rgba(79,195,247,.38); border-radius: 8px;
+  background: rgba(26,32,53,.94); color: #f4f8ff; box-shadow: 0 3px 14px rgba(0,0,0,.22);
+  font: 700 12px/1.2 system-ui,-apple-system,sans-serif; backdrop-filter: blur(10px);
+}
+.giloa-news-brand { flex: 0 0 auto; color: #4fc3f7; font-weight: 900; letter-spacing: .12em; }
+.giloa-news-viewport { min-width: 0; flex: 1 1 auto; overflow: hidden; white-space: nowrap; }
+.giloa-news-track { display: inline-flex; align-items: center; width: max-content; animation: giloa-news-marquee var(--giloa-news-duration, 70s) linear infinite; }
+.giloa-news-item { display: inline-flex; align-items: center; gap: 7px; padding-right: 34px; color: #f4f8ff; text-decoration: none; }
+.giloa-news-item:hover .giloa-news-title { color: #4fc3f7; text-decoration: underline; }
+.giloa-news-category { flex: 0 0 auto; color: #4fc3f7; font-size: 10px; font-weight: 900; }
+.giloa-news-title { overflow: hidden; text-overflow: ellipsis; }
+.giloa-news-status { flex: 0 0 auto; color: rgba(235,245,255,.72); font-size: 10px; font-weight: 600; }
+.giloa-news-pause { flex: 0 0 24px; width: 24px; height: 24px; padding: 0; border: 1px solid rgba(79,195,247,.45); border-radius: 6px; background: transparent; color: #4fc3f7; cursor: pointer; }
+.giloa-news-ticker.is-paused .giloa-news-track { animation-play-state: paused; }
+@keyframes giloa-news-marquee { from { transform: translateX(0); } to { transform: translateX(var(--giloa-news-distance, -50%)); } }
+@media (max-width: 600px) {
+  .giloa-news-ticker { top: calc(env(safe-area-inset-top, 0px) + 42px); left: 5px; right: 5px; height: 31px; gap: 7px; padding: 0 7px; font-size: 11px; }
+  .giloa-news-status { max-width: 48%; overflow: hidden; text-overflow: ellipsis; }
+}
+@media (prefers-reduced-motion: reduce) { .giloa-news-track { animation: none; } }
