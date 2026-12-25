@@ -1,4 +1,4 @@
-var APP_CACHE = "giloa-app-shell-v322";
+var APP_CACHE = "giloa-app-shell-v323";
 var RUNTIME_CACHE = "giloa-runtime-v77";
 var TILE_CACHE = "giloa-map-tiles-v6";
 var TILE_CACHE_MAX = 300;
@@ -19,6 +19,7 @@ var CORE_ASSETS = [
   "./vendor/leaflet.css?v=app-local-9", "./vendor/leaflet.js?v=app-local-9", "./vendor/MarkerCluster.css?v=app-local-9", "./vendor/MarkerCluster.Default.css?v=app-local-9", "./vendor/leaflet.markercluster.js?v=app-local-9"
 ];
 var OPTIONAL_CORE_ASSETS = [
+  "./features/company/company-ticker.js?v=2", "./features/news/news-ticker.js?v=2", "./features/news/news-ticker.css?v=1",
   "./time-trace.css?v=app-local-1", "./tutorial.css?v=app-local-131", "./time-trace.js?v=app-local-1", "./hidden-missions.obfuscated.js?v=app-local-2", "./tutorial.js?v=app-local-134", "./config.js?v=app-local-11",
   // HUD 아바타에 항상 즉시 표시되는 유일한 이미지이므로 core로 유지한다.
   "./gilo many appearance/gilo-tutorial-welcome-transparent.png",
@@ -146,8 +147,8 @@ self.addEventListener("fetch", function(event) {
   if (event.request.mode === "navigate") {
     // Keep standalone pages separate from the offline map shell.
     const pagePath = url.pathname.slice(new URL(self.registration.scope).pathname.length);
-    if (pagePath === "hangul/level.html" || /^(me|hangul)(?:\/(?:index\.html)?)?$/.test(pagePath)) {
-      const pageKey = new URL(pagePath === "hangul/level.html" ? pagePath : pagePath.split("/")[0] + "/", self.registration.scope).href;
+    if (pagePath === "company-ticker-demo.html" || pagePath === "hangul/level.html" || /^(me|hangul)(?:\/(?:index\.html)?)?$/.test(pagePath)) {
+      const pageKey = new URL(/\.html$/.test(pagePath) ? pagePath : pagePath.split("/")[0] + "/", self.registration.scope).href;
       event.respondWith(fetch(event.request, {cache:"no-cache"}).then(function(response) {
         if (response.ok && /text\/html/i.test(response.headers.get("content-type") || "")) {
           const copy = response.clone();
