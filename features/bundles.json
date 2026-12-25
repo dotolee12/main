@@ -495,6 +495,10 @@
     {
       "path": "features/news/news-ticker.css",
       "role": "뉴스 띠 디자인·일시정지·움직임 감소 지원"
+    },
+    {
+      "path": "features/company/company-ticker.js",
+      "role": "기업 홍보 예시·브랜드 이미지·공식 홈페이지·수동 지역 선택"
     }
   ]
 }
