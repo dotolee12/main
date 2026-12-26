@@ -971,11 +971,11 @@ class="giloa-update-notice" aria-hidden="true" hidden role="dialog" aria-modal="
 <audio id="adventure-music-audio" preload="none" playsinline src="./assets/audio/giloa-adventure.mp3"></audio>
 <script src="./startup-music.js?v=4" defer></script>
 <script src="./features/news/news-ticker.js?v=2" defer></script>
-<script src="./features/company/company-ticker.js?v=2" defer></script>
+<script src="./features/company/company-ticker.js?v=3" defer></script>
 <script>
 if (window.location.protocol !== "file:" && "serviceWorker" in navigator && !(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform())) {
     window.addEventListener("load", function() {
-    navigator.serviceWorker.register("./sw.js?v=company-20261225-2", { updateViaCache: "none" })
+    navigator.serviceWorker.register("./sw.js?v=edges-20261226-1", { updateViaCache: "none" })
             .then(function(registration) { console.log("SW 등록 완료"); return registration.update(); })
             .catch(function(e) { console.warn("SW 등록 실패", e); });
     });
