@@ -1,4 +1,4 @@
-var APP_CACHE = "giloa-app-shell-v324";
+var APP_CACHE = "giloa-app-shell-v325";
 var RUNTIME_CACHE = "giloa-runtime-v77";
 var TILE_CACHE = "giloa-map-tiles-v6";
 var TILE_CACHE_MAX = 300;
@@ -19,7 +19,7 @@ var CORE_ASSETS = [
   "./vendor/leaflet.css?v=app-local-9", "./vendor/leaflet.js?v=app-local-9", "./vendor/MarkerCluster.css?v=app-local-9", "./vendor/MarkerCluster.Default.css?v=app-local-9", "./vendor/leaflet.markercluster.js?v=app-local-9"
 ];
 var OPTIONAL_CORE_ASSETS = [
-  "./features/company/company-ticker.js?v=3", "./features/news/news-ticker.js?v=2", "./features/news/news-ticker.css?v=1",
+  "./features/company/company-ticker.js?v=4", "./features/news/news-ticker.js?v=2", "./features/news/news-ticker.css?v=1",
   "./time-trace.css?v=app-local-1", "./tutorial.css?v=app-local-131", "./time-trace.js?v=app-local-1", "./hidden-missions.obfuscated.js?v=app-local-2", "./tutorial.js?v=app-local-134", "./config.js?v=app-local-11",
   // HUD 아바타에 항상 즉시 표시되는 유일한 이미지이므로 core로 유지한다.
   "./gilo many appearance/gilo-tutorial-welcome-transparent.png",
