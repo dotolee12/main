@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28T12:03:18.616Z",
+  "todayKst": "2026-12-28",
+  "sources": [
+    {
+      "source": "popup-stores",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "source": "tour-api",
+      "status": "skipped",
+      "reason": "TOUR_API_KEY missing"
+    },
+    {
+      "source": "public-festival",
+      "status": "skipped",
+      "reason": "DATA_GO_KR_API_KEY missing"
+    },
+    {
+      "source": "culture-portal",
+      "status": "skipped",
+      "reason": "CULTURE_API_KEY missing"
+    },
+    {
+      "source": "seoul-open-data",
+      "status": "skipped",
+      "reason": "SEOUL_OPEN_API_KEY missing"
+    },
+    {
+      "source": "gg-open-data",
+      "status": "skipped",
+      "reason": "GG_OPEN_API_KEY missing"
+    },
+    {
+      "source": "kopis",
+      "status": "skipped",
+      "reason": "KOPIS_API_KEY missing"
+    },
+    {
+      "source": "bizinfo",
+      "status": "skipped",
+      "reason": "BIZINFO_API_KEY missing"
+    },
+    {
+      "source": "naver-search",
+      "status": "skipped",
+      "reason": "NAVER_CLIENT_ID/SECRET missing"
+    }
+  ],
+  "stats": {
+    "rawCount": 13,
+    "validCount": 1,
+    "dedupedCount": 1,
+    "mergedCount": 0,
+    "geocodedCount": 1
+  },
+  "events": [
+    {
+      "id": "seoul-plaza-ice-2026-2027",
+      "kind": "event",
+      "names": {
+        "ko": "서울광장 스케이트장",
+        "en": "Seoul Plaza Ice Skating Rink",
+        "ja": "ソウル広場スケート場",
+        "zh": "首尔广场溜冰场",
+        "es": "Pista de patinaje de Seoul Plaza"
+      },
+      "address": "서울 중구 세종대로 110",
+      "place": "서울광장 · 시청역 5번 출구 앞",
+      "sido": "서울",
+      "sigungu": "중구",
+      "lat": 37.565704,
+      "lng": 126.976862,
+      "start": "2026-12-18",
+      "end": "2027-02-09",
+      "source": "https://plaza.seoul.go.kr/archives/18954",
+      "publisher": "서울특별시 서울광장",
+      "checkedAt": "2026-11-20",
+      "providers": [
+        "popup-stores"
+      ],
+      "floor": "서울광장 · 시청역 5번 출구 앞",
+      "hours": "Sun–Thu 10:00–21:30 / Fri–Sat 10:00–00:30"
+    }
+  ]
+}

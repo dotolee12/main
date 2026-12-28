@@ -131,6 +131,10 @@
 | [data/popup-stores.json](../data/popup-stores.json) | 공식 출처·확인일·기간·주소를 가진 수동 검증 팝업 목록 |
 | [features/news/news-ticker.js](../features/news/news-ticker.js) | 네이버 뉴스 서버 연결·왼쪽 스크롤·다국어 UI 및 제목 자동 번역·안전한 원문 링크 |
 | [features/news/news-ticker.css](../features/news/news-ticker.css) | 뉴스 띠 디자인·일시정지·움직임 감소 지원 |
-| [features/company/company-ticker.js](../features/company/company-ticker.js) | 글로벌 기업·서울 독립 브랜드(직영 1~9개)·공식 로고 및 홈페이지·수동 지역 선택 |
+| [features/company/company-ticker.js](../features/company/company-ticker.js) | 글로벌 기업·서울 독립 브랜드(직영 1~9개)·공식 로고 및 홈페이지·하단 반경 1km 진행 중 지역 행사 스크롤 |
+| [data/nationwide-events.json](../data/nationwide-events.json) | 매일 자동 수집·중복 병합된 전국 행사(축제·팝업·전시·공연·박람회·마켓) 데이터 |
+| [data/event-geocode-cache.json](../data/event-geocode-cache.json) | 전국 행사 주소 지오코딩 캐시(좌표 재조회 방지) |
+| [tools/events-dedup.mjs](../tools/events-dedup.mjs) | 전국 행사 정규화·좌표 검증·중복 병합(Deduplication) 모듈 |
+| [tools/update-nationwide-events.mjs](../tools/update-nationwide-events.mjs) | 1·2차 공공/검색 API 기반 전국 행사 매일 수집 스크립트 |
 
 HTML 조각은 완성된 페이지가 아닙니다. 화면 확인은 조립한 프로젝트 루트의 `index.html`을 서버로 열거나 https://giloa.kr/ 에서 하세요.
