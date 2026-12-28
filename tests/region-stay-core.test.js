@@ -5,12 +5,22 @@
     if (!Array.prototype.filter) Array.prototype.filter = function(fn) { var out = []; for (var i = 0; i < this.length; i += 1) if (fn(this[i], i, this)) out.push(this[i]); return out; };
     if (!Array.prototype.reduce) Array.prototype.reduce = function(fn, initial) { var value = initial; for (var i = 0; i < this.length; i += 1) value = fn(value, this[i], i, this); return value; };
     if (!Array.prototype.indexOf) Array.prototype.indexOf = function(value) { for (var i = 0; i < this.length; i += 1) if (this[i] === value) return i; return -1; };
-    var fso = new ActiveXObject("Scripting.FileSystemObject");
-    var testFile = WScript.ScriptFullName;
-    var root = fso.GetParentFolderName(fso.GetParentFolderName(testFile));
-    var stream = fso.OpenTextFile(fso.BuildPath(root, "region-stay-core.js"), 1, false, 0);
-    eval(stream.ReadAll());
-    stream.Close();
+    // Node/CI uses CommonJS; retain the legacy Windows Script Host entry point.
+    var core;
+    var report;
+    if (typeof module === "object" && module.exports) {
+        core = require("../region-stay-core.js");
+        report = function(message) { console.log(message); };
+    } else {
+        var fso = new ActiveXObject("Scripting.FileSystemObject");
+        var testFile = WScript.ScriptFullName;
+        var root = fso.GetParentFolderName(fso.GetParentFolderName(testFile));
+        var stream = fso.OpenTextFile(fso.BuildPath(root, "region-stay-core.js"), 1, false, 0);
+        eval(stream.ReadAll());
+        stream.Close();
+        core = GiloaRegionStayCore;
+        report = function(message) { WScript.Echo(message); };
+    }
 
     var HOUR = 60 * 60 * 1000;
     var MINUTE = 60 * 1000;
@@ -23,11 +33,11 @@
         return pointValue.lat === 1 ? "Hanam" : pointValue.lat === 2 ? "Gimpo" : pointValue.lat === 3 ? "Goyang" : "";
     }
     function calculate(points) {
-        return GiloaRegionStayCore.calculate(points, cityFor, { cities:["Hanam", "Gimpo", "Goyang"], maximumAccuracy:100, maximumGapMs:2 * MINUTE });
+        return core.calculate(points, cityFor, { cities:["Hanam", "Gimpo", "Goyang"], maximumAccuracy:100, maximumGapMs:2 * MINUTE });
     }
     function equal(name, actual, expected) {
         if (actual !== expected) throw new Error(name + ": expected " + expected + ", got " + actual);
-        WScript.Echo("PASS " + name);
+        report("PASS " + name);
     }
 
     // A: 30 minutes of valid Hanam GPS.
@@ -48,5 +58,5 @@
     equal("G 20m plus 40m across outage", calculate([point(3, 1, 21, 30), point(3, 121, 161, 30)]).Goyang, HOUR);
     // Adjacent samples use their timestamp delta instead of point count.
     equal("timestamp pair delta", calculate([point(1, 1, 1, 10), point(1, 1.25, 1.25, 10)]).Hanam, 15 * 1000);
-    WScript.Echo("All regional stay tests passed.");
+    report("All regional stay tests passed.");
 })();
