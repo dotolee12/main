@@ -11,7 +11,10 @@
     "features:find": "node tools/build-feature-sources.mjs --find",
     "test:features": "node --test tests/feature-layout.test.cjs",
     "preprotect": "npm run features:check",
-    "preprotect:check": "npm run features:check"
+    "preprotect:check": "npm run features:check",
+    "test:regression": "node tools/run-regression.mjs",
+    "test:regression:list": "node tools/run-regression.mjs --list",
+    "test:protected": "node --test tests/protected-build-regression.test.js"
   },
   "devDependencies": {
     "clean-css": "5.3.3",

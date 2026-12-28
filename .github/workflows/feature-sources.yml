@@ -7,8 +7,11 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -16,3 +19,30 @@ jobs:
         run: node tools/build-feature-sources.mjs --check
       - name: Test assembly and preservation guards
         run: node --test tests/feature-layout.test.cjs
+  regression:
+    name: Automated regression tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install isolated test dependencies
+        run: |
+          npm install --prefix "$RUNNER_TEMP/giloa-test-deps" --no-save --ignore-scripts --no-audit --no-fund jsdom@24.1.3 fake-indexeddb@6.0.0
+          echo "GPX_TEST_DEPS=$RUNNER_TEMP/giloa-test-deps/node_modules" >> "$GITHUB_ENV"
+      - name: List tests and separate protected-artifact checks
+        run: npm run test:regression:list
+      - name: Run all committed regression tests
+        id: regression
+        run: npm run test:regression
+      - name: Report verification boundary
+        if: always()
+        run: |
+          echo "### GILOA regression tests" >> "$GITHUB_STEP_SUMMARY"
+          echo "Automated regression outcome: ${{ steps.regression.outcome }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Protected-artifact and physical device tests: separate/manual (not verified by CI)." >> "$GITHUB_STEP_SUMMARY"
+          echo "This workflow does not merge or deploy." >> "$GITHUB_STEP_SUMMARY"
