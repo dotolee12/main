@@ -498,7 +498,23 @@
     },
     {
       "path": "features/company/company-ticker.js",
-      "role": "글로벌 기업·서울 독립 브랜드(직영 1~9개)·공식 로고 및 홈페이지·수동 지역 선택"
+      "role": "글로벌 기업·서울 독립 브랜드(직영 1~9개)·공식 로고 및 홈페이지·하단 반경 1km 진행 중 지역 행사 스크롤"
+    },
+    {
+      "path": "data/nationwide-events.json",
+      "role": "매일 자동 수집·중복 병합된 전국 행사(축제·팝업·전시·공연·박람회·마켓) 데이터"
+    },
+    {
+      "path": "data/event-geocode-cache.json",
+      "role": "전국 행사 주소 지오코딩 캐시(좌표 재조회 방지)"
+    },
+    {
+      "path": "tools/events-dedup.mjs",
+      "role": "전국 행사 정규화·좌표 검증·중복 병합(Deduplication) 모듈"
+    },
+    {
+      "path": "tools/update-nationwide-events.mjs",
+      "role": "1·2차 공공/검색 API 기반 전국 행사 매일 수집 스크립트"
     }
   ]
 }
