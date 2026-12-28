@@ -425,3 +425,79 @@ test('company-ticker shows localized waiting and empty messages without breaking
   assert.equal(bottom2.classList.contains('ge-empty'), true);
   assert.ok(bottom2.querySelector('.ge-track').children[0].textContent.includes('반경 1km 내 진행 중인 행사 없음'));
 });
+
+test('company-ticker follows visible map center on moveend and falls back to currentPos when map is absent', async () => {
+  const source = fs.readFileSync(path.join(ROOT, 'features', 'company', 'company-ticker.js'), 'utf8');
+  const stub = createDomStub('ko');
+  let center = { lat: 37.565704, lng: 126.976862 };
+  const handlers = {};
+  const fakeMap = {
+    getCenter: () => center,
+    on: (ev, fn) => { handlers[ev] = fn; }
+  };
+  const fixedNow = Date.parse('2026-12-28T03:00:00Z');
+  const FakeDate = class extends Date {
+    constructor(...args) { super(...(args.length ? args : [fixedNow])); }
+    static now() { return fixedNow; }
+  };
+  const sample = {
+    events: [
+      {
+        id: 'plaza',
+        kind: 'festival',
+        names: { ko: '서울광장 스케이트장' },
+        lat: 37.565704,
+        lng: 126.976862,
+        start: '2026-12-18',
+        end: '2027-02-09',
+        source: 'https://plaza.seoul.go.kr/archives/18954'
+      },
+      {
+        id: 'songpa',
+        kind: 'popup',
+        names: { ko: '서울책보고 겨울 팝업' },
+        lat: 37.522028,
+        lng: 127.103847,
+        start: '2026-12-08',
+        end: '2027-02-28',
+        source: 'https://example.com/songpa'
+      }
+    ]
+  };
+  const context = {
+    window: { addEventListener() {}, giloaMapBootstrap: fakeMap },
+    document: stub.document,
+    MutationObserver: stub.MutationObserver,
+    Intl,
+    Date: FakeDate,
+    URL,
+    innerHeight: 900,
+    setInterval: () => 0,
+    console,
+    // Even if GPS is in Jeju, map center (Seoul Plaza) drives the bottom ticker.
+    currentPos: { lat: 33.4996, lng: 126.5312 },
+    fetch: async url => ({
+      ok: true,
+      json: async () => url.includes('nationwide-events.json') ? sample : { events: [] }
+    })
+  };
+  vm.runInNewContext(source, context);
+  await new Promise(resolve => setTimeout(resolve, 20));
+
+  const bottom = stub.byId.get('giloa-edge-events');
+  assert.equal(bottom.classList.contains('ge-empty'), false);
+  assert.ok(bottom.querySelector('.ge-track').children[0].children[0].textContent.includes('서울광장 스케이트장'));
+  assert.equal(typeof handlers.moveend, 'function');
+
+  // Pan map to Songpa -> moveend immediately switches ticker events
+  center = { lat: 37.522028, lng: 127.103847 };
+  handlers.moveend();
+  assert.equal(bottom.classList.contains('ge-empty'), false);
+  assert.ok(bottom.querySelector('.ge-track').children[0].children[0].textContent.includes('서울책보고 겨울 팝업'));
+
+  // Pan map to empty area -> shows empty message
+  center = { lat: 33.4996, lng: 126.5312 };
+  handlers.moveend();
+  assert.equal(bottom.classList.contains('ge-empty'), true);
+  assert.ok(bottom.querySelector('.ge-track').children[0].textContent.includes('반경 1km 내 진행 중인 행사 없음'));
+});

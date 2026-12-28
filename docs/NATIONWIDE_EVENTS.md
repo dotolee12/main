@@ -71,7 +71,8 @@
 
 ## 4. 하단 `'지역 행사'` 1km 필터링 동작
 
-- 사용자 현재 위치(`currentPos.lat`, `currentPos.lng`)에서 **Haversine 거리 1,000m(1km) 이내**이고,
+- **기준 좌표**: 현재 보고 있는 지도 중심(`map.getCenter()` / `window.giloaMapBootstrap.getCenter()`) 기준이며, 지도를 움직이면 `moveend` 이벤트에서 즉시 갱신됩니다. 지도 인스턴스가 아직 없을 때는 `currentPos`(현재 GPS 위치)로 폴백합니다.
+- 위 기준 좌표에서 **Haversine 거리 1,000m(1km) 이내**이고,
 - 한국 시간(KST) 기준 **현재 진행 중(`start <= today <= end`)**이며,
 - 유효한 한국 좌표와 `https://` 출처 URL이 있는 행사만 거리순으로 표시합니다.
 - 표시 형식: `[카테고리] 행사명 · 320m · ~02/09` (오른쪽 방향으로 스크롤).
