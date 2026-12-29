@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:23:51.371Z",
-  "todayKst": "2026-12-28",
+  "updatedAt": "2026-12-29T02:10:10.997Z",
+  "todayKst": "2026-12-29",
   "sources": [
     {
       "source": "popup-stores",
@@ -10,18 +10,18 @@
     },
     {
       "source": "tour-api",
-      "status": "ok",
-      "count": 54
+      "status": "error",
+      "reason": "fetch failed"
     },
     {
       "source": "publicfestival",
       "status": "error",
-      "reason": "HTTP 403"
+      "reason": "fetch failed"
     },
     {
       "source": "cultureportal",
       "status": "error",
-      "reason": "HTTP 403"
+      "reason": "fetch failed"
     },
     {
       "source": "seoul-open-data",
@@ -50,34 +50,13 @@
     }
   ],
   "stats": {
-    "rawCount": 4067,
-    "validCount": 289,
-    "dedupedCount": 278,
-    "mergedCount": 11,
-    "geocodedCount": 278
+    "rawCount": 4013,
+    "validCount": 234,
+    "dedupedCount": 229,
+    "mergedCount": 5,
+    "geocodedCount": 229
   },
   "events": [
-    {
-      "id": "evt-75349696a3",
-      "kind": "event",
-      "names": {
-        "ko": "페인터즈"
-      },
-      "address": "서울특별시 중구 정동길 3 (정동) 경향신문사 1층",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "중구",
-      "lat": 37.568173,
-      "lng": 126.969976,
-      "start": "2022-11-01",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3481597",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
     {
       "id": "evt-137406798a",
       "kind": "event",
@@ -94,114 +73,9 @@
       "end": "2026-12-31",
       "source": "https://youth.seoul.go.kr/youthConts.do?key=2310200023&sc_pbancSeCd=005&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200005",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-6d7fdb2cee",
-      "kind": "event",
-      "names": {
-        "ko": "광안리 M(Marvelous) 드론 × 레이저쇼"
-      },
-      "address": "부산광역시 수영구 광안해변로 219 (광안동)",
-      "place": "",
-      "sido": "부산",
-      "sigungu": "수영구",
-      "lat": 35.153773,
-      "lng": 129.11852,
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2786391",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-28e5b29d97",
-      "kind": "event",
-      "names": {
-        "ko": "2026 숭례문 파수의식"
-      },
-      "address": "서울특별시 중구 세종대로 40 (남대문로4가)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "중구",
-      "lat": 37.559928,
-      "lng": 126.975361,
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3107059",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-676a04f861",
-      "kind": "event",
-      "names": {
-        "ko": "서울 왕궁수문장 교대의식"
-      },
-      "address": "서울특별시 중구 세종대로 99 (정동)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "중구",
-      "lat": 37.565055,
-      "lng": 126.976575,
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=292961",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-7ea3cad9f1",
-      "kind": "event",
-      "names": {
-        "ko": "남산봉수의식 등 전통문화행사"
-      },
-      "address": "서울특별시 종로구 종로 54 (관철동)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "종로구",
-      "lat": 37.569767,
-      "lng": 126.983678,
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2809535",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-e0f02b75ef",
-      "kind": "performance",
-      "names": {
-        "ko": "국악공연 진연"
-      },
-      "address": "서울특별시 종로구 인사동5길 10 (인사동)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "종로구",
-      "lat": 37.572865,
-      "lng": 126.985653,
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4060434",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -220,7 +94,7 @@
       "end": "2026-12-31",
       "source": "https://www.seoulup.or.kr/program.do?type=Education",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -241,10 +115,9 @@
       "end": "2027-12-31",
       "source": "https://ddp.or.kr/index.html?menuno=797&siteno=2&bbsno=11&boardno=145&bbstopno=11&act=view&subno=1",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
-        "seoul-open-data",
-        "tour-api"
+        "seoul-open-data"
       ]
     },
     {
@@ -263,7 +136,7 @@
       "end": "2026-12-31",
       "source": "https://www.seoulup.or.kr/detail.do?NTT_ID=notice&BBS_ID=8226",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -284,30 +157,9 @@
       "end": "2026-12-31",
       "source": "https://www.seoulup.or.kr/display/detail.do?type=Project_Past&BBS_ID=7697",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-013d0c5c52",
-      "kind": "event",
-      "names": {
-        "ko": "왕가의 산책"
-      },
-      "address": "인천광역시 영종구 공항로 272 (운서동) (세종로)",
-      "place": "",
-      "sido": "인천",
-      "sigungu": "영종구",
-      "lat": 37.458351,
-      "lng": 126.427699,
-      "start": "2026-01-05",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2433596",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -326,7 +178,7 @@
       "end": "2026-12-31",
       "source": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=721&boardno=16&bbstopno=721&act=view&subno=",
       "publisher": "동대문디자인플라자(DDP)",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -347,7 +199,7 @@
       "end": "2026-12-31",
       "source": "https://museum.seoul.go.kr/sekm/front/edu/programView.do?currentPage=1&search_query=&e_id=125&locale=KO&typ=",
       "publisher": "서울우리소리박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -368,30 +220,9 @@
       "end": "2026-12-30",
       "source": "https://www.samcheonggak.or.kr/view/%EC%88%98%EC%9A%94%EC%83%81%EC%84%A4",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-942ce570d9",
-      "kind": "event",
-      "names": {
-        "ko": "2026 섬 방문의 해"
-      },
-      "address": "전남광주통합특별시 여수시 선어시장길 6 (중앙동)",
-      "place": "",
-      "sido": "전남",
-      "sigungu": "여수시",
-      "lat": 34.739578,
-      "lng": 127.736372,
-      "start": "2026-03-01",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -410,7 +241,7 @@
       "end": "2027-01-31",
       "source": "https://saip.or.kr/lecture/jung.php",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -431,7 +262,7 @@
       "end": "2026-12-31",
       "source": "https://www.sfac.or.kr/artspace/artspace/sindang_notice.do?bcIdx=137937",
       "publisher": "서울문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -452,7 +283,7 @@
       "end": "2026-12-31",
       "source": "https://museum.seoul.go.kr/www/board/NR_boardView.do?q_applyState=-",
       "publisher": "서울역사박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -473,7 +304,7 @@
       "end": "2026-12-31",
       "source": "https://science.seoul.go.kr/program/science/read?menuId=14&progMstId=1720",
       "publisher": "서울시립과학관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -494,7 +325,7 @@
       "end": "2027-05-30",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1512457",
       "publisher": "서울시립북서울미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -515,7 +346,7 @@
       "end": "2026-12-29",
       "source": "https://www.sfac.or.kr/asa/edu/view.do?eduMstSeq=36695",
       "publisher": "서울문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -536,7 +367,7 @@
       "end": "2027-08-29",
       "source": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/184",
       "publisher": "서울공예박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -557,30 +388,9 @@
       "end": "2026-12-31",
       "source": "https://seoulbusking.com/",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-8a888062d5",
-      "kind": "performance",
-      "names": {
-        "ko": "2026 서울거리공연 구석구석라이브"
-      },
-      "address": "서울특별시 종로구 세종대로 지하172 (세종로)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "종로구",
-      "lat": 37.571623,
-      "lng": 126.976788,
-      "start": "2026-05-01",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2720203",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -599,30 +409,9 @@
       "end": "2026-12-30",
       "source": "https://home.sookmyung.ac.kr/chungyoungyang/6797/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGY2h1bmd5b3VuZ3lhbmclMkY4NjQlMkYyMTYxOTAlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNnNyY2hDb2x1bW4lM0QlMjZzcmNoV3JkJTNEJTI2YmJzQ2xTZXElM0QlMjZiYnNPcGVuV3JkU2VxJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNmlzVmlld01pbmUlM0RmYWxzZSUyNnBhc3N3b3JkJTNEJTI2",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-5627b5a698",
-      "kind": "event",
-      "names": {
-        "ko": "문화가 흐르는 서울광장"
-      },
-      "address": "서울특별시 중구 을지로 지하12 (을지로1가)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "중구",
-      "lat": 37.565448,
-      "lng": 126.978782,
-      "start": "2026-05-06",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2598331",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -641,7 +430,7 @@
       "end": "2027-03-31",
       "source": "https://www.sfac.or.kr/opensquare/notice/notice_list.do?cbIdx=955&bcIdx=138037&type=",
       "publisher": "서울문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -662,7 +451,7 @@
       "end": "2027-01-10",
       "source": "https://www.jfac.or.kr/site/main/program/perf_all_list_view?pgIdx=2735",
       "publisher": "종로문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -683,10 +472,9 @@
       "end": "2026-12-31",
       "source": "https://cwdsarangchae.kr/ko/board/specialexhibition/current/detail.kto?searchNo=3598",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
-        "seoul-open-data",
-        "tour-api"
+        "seoul-open-data"
       ]
     },
     {
@@ -705,7 +493,7 @@
       "end": "2026-12-31",
       "source": "https://www.seoulfilmcenter.com/index.do",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -726,7 +514,7 @@
       "end": "2027-05-16",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1538201",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -747,7 +535,7 @@
       "end": "2026-12-31",
       "source": "https://sema.seoul.go.kr/kr/whatson/education/detail?acadmyEeNo=1550659",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -768,7 +556,7 @@
       "end": "2027-05-30",
       "source": "https://museum.seoul.go.kr/sekm/front/display/specialView.do?currentPage=1&search_query=&e_id=131&e_cd=3&locale=KO",
       "publisher": "서울우리소리박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -789,7 +577,7 @@
       "end": "2027-05-16",
       "source": "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=19181&searchCondition=&searchKeyword=&pageIndex=1",
       "publisher": "서울식물원",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -810,7 +598,7 @@
       "end": "2027-04-11",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1549929",
       "publisher": "서울시립북서울미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -831,7 +619,7 @@
       "end": "2027-03-07",
       "source": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20260623170800431&ctgCd=&showSummaryYn=N",
       "publisher": "서울역사박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -852,7 +640,7 @@
       "end": "2027-12-31",
       "source": "https://www.seoulchildrensmuseum.org/display/displayExhibition28.do",
       "publisher": "서울상상나라",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -873,7 +661,7 @@
       "end": "2026-12-31",
       "source": "https://booking.naver.com/booking/12/bizes/1669303",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -894,7 +682,7 @@
       "end": "2026-12-31",
       "source": "https://seoulmaster.co.kr/bbs/board.php?bo_table=bbs1&wr_id=220",
       "publisher": "서울무형유산교육전시장",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -915,7 +703,7 @@
       "end": "2026-12-31",
       "source": "https://www.sfac.or.kr/opensquare/notice/notice_list.do?cbIdx=955&bcIdx=138515&type=",
       "publisher": "서울문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -936,7 +724,7 @@
       "end": "2027-05-16",
       "source": "https://botanicpark.seoul.go.kr/front/lookaround/exhibit_view31.do",
       "publisher": "서울식물원",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -957,7 +745,7 @@
       "end": "2027-06-20",
       "source": "https://sema.seoul.go.kr/kr/whatson/event/detail?evtNo=1583169",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -978,7 +766,7 @@
       "end": "2027-02-14",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1576838",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -999,7 +787,7 @@
       "end": "2026-12-30",
       "source": "https://science.seoul.go.kr/RAIM/bbsctt/view.do?menuTy=&bbscttSn=2608300002&sc_bbsctt_field_sn=0009&sc_bbsctt_adit_iem_cn=&key=2304100032&sc_custom1=&pageIndex=1&orderBy=bbscttOrdr+desc&sc=&sw=",
       "publisher": "서울로봇인공지능과학관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1020,7 +808,7 @@
       "end": "2027-07-03",
       "source": "https://www.jnfac.or.kr/art/show/view/16602",
       "publisher": "중랑문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1041,7 +829,7 @@
       "end": "2027-05-16",
       "source": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260918081141931556",
       "publisher": "서울식물원",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1062,7 +850,7 @@
       "end": "2027-02-21",
       "source": "https://ddp.or.kr/index.html?menuno=230&siteno=2&bbsno=610&boardno=15&bbstopno=610&act=view&subno=",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1083,7 +871,7 @@
       "end": "2027-03-07",
       "source": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/194",
       "publisher": "서울공예박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1104,7 +892,7 @@
       "end": "2026-12-31",
       "source": "https://seouleoullim.or.kr/site/board/board-view?id=598&board_type=notice",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1125,7 +913,7 @@
       "end": "2026-12-31",
       "source": "https://gdl.gangseo.seoul.kr/ApplyForPatricipate/LibCultureProgramList",
       "publisher": "강서구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1146,7 +934,7 @@
       "end": "2026-12-31",
       "source": "https://mplib.mapo.go.kr/sglib/PGM3028/eventDetail.do?eventSn=13448",
       "publisher": "마포구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1167,7 +955,7 @@
       "end": "2027-03-28",
       "source": "https://museum.ep.go.kr/exhibit/special_scheduled.asp?page=v&seq=34",
       "publisher": "은평역사한옥박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1188,7 +976,7 @@
       "end": "2027-05-30",
       "source": "https://soma.kspo.or.kr/dspy/display/240",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1209,7 +997,7 @@
       "end": "2027-05-30",
       "source": "https://archivist.kr/exi?m=gov&i=1793311494",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1230,7 +1018,7 @@
       "end": "2027-01-17",
       "source": "https://ddmac.or.kr/sub04/sub01.php?type=view&uid=9610",
       "publisher": "동대문문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1251,7 +1039,7 @@
       "end": "2026-12-31",
       "source": "https://www.jfac.or.kr/site/main/program/perf_all_list_view?pgIdx=2852",
       "publisher": "종로문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1272,7 +1060,7 @@
       "end": "2027-02-14",
       "source": "https://archivist.kr/exi?m=gov&i=1792833372",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1293,7 +1081,7 @@
       "end": "2029-08-31",
       "source": "https://archives.seoul.go.kr/exhibitions-programs/exhibitions/5980",
       "publisher": "서울기록원",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1314,7 +1102,7 @@
       "end": "2027-02-21",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1335,30 +1123,9 @@
       "end": "2027-04-23",
       "source": "https://seoulup.or.kr/display/detail.do?type=Project_Past&BBS_ID=8907",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-64f08e6521",
-      "kind": "festival",
-      "names": {
-        "ko": "운정호수공원 불꽃축제"
-      },
-      "address": "경기도 파주시 소리천로 67 (와동동) 운정호수공원 일대",
-      "place": "",
-      "sido": "경기",
-      "sigungu": "파주시",
-      "lat": 37.71873,
-      "lng": 126.763283,
-      "start": "2026-10-31",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2789700",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -1377,7 +1144,7 @@
       "end": "2027-04-17",
       "source": "https://seoulup.or.kr/display/detail.do?type=Project_Past&BBS_ID=8856",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1398,7 +1165,7 @@
       "end": "2027-03-28",
       "source": "https://royal.khs.go.kr/ROYAL/contents/R201000000.do?act=view&ceIdx=202611020320&selDate=2026-12-14",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1419,7 +1186,7 @@
       "end": "2027-09-19",
       "source": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/199",
       "publisher": "서울공예박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1440,7 +1207,7 @@
       "end": "2026-12-31",
       "source": "https://seouleoullim.or.kr/site/course/list?t=CT",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1461,7 +1228,7 @@
       "end": "2027-02-28",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1604602",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1482,7 +1249,7 @@
       "end": "2027-03-28",
       "source": "https://museum.seoul.go.kr/sulm/board/NR_boardList.do?bbsCd=1002",
       "publisher": "서울생활사박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1503,30 +1270,9 @@
       "end": "2027-02-26",
       "source": "https://sca.seoul.go.kr/seoulhour/site/urbanArch/exhibition/exhibitPre/1329",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-70453da970",
-      "kind": "exhibition",
-      "names": {
-        "ko": "MATERIALISM｜비야케 잉겔스 그룹 기획 전시"
-      },
-      "address": "서울특별시 중구 세종대로 119 (태평로1가)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "중구",
-      "lat": 37.566884,
-      "lng": 126.976702,
-      "start": "2026-11-07",
-      "end": "2027-02-28",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4144229",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -1545,7 +1291,7 @@
       "end": "2027-02-09",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37771&menuNo=200558",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1566,7 +1312,7 @@
       "end": "2027-01-31",
       "source": "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=20986&searchCondition=&searchKeyword=&pageIndex=1",
       "publisher": "서울식물원",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1587,7 +1333,7 @@
       "end": "2026-12-31",
       "source": "https://www.sfac.or.kr/participation/sfac_program.do?pageIndex=1&eduMstSeq=38008&eduScheSeq=&mode=VIEW&mstStatus=&eduGubunSel=",
       "publisher": "서울문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1608,7 +1354,7 @@
       "end": "2027-02-28",
       "source": "https://artbookbogo.kr/seoul/menu/10045/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=28757&cultureTypeCdArr=EXHB&searchCultureTypeCd=&searchOperStatusCd=VALID",
       "publisher": "서울아트책보고",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1629,7 +1375,7 @@
       "end": "2027-03-28",
       "source": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20261106093257087&ctgCd=&showSummaryYn=N",
       "publisher": "서울역사박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1650,7 +1396,7 @@
       "end": "2027-03-07",
       "source": "https://baekjemuseum.seoul.go.kr/dreamvillage/board/notice/index.jsp?boardid=SDM0401000000&mmode=content&mpid=SDM0401000000&skin=notice&pid=23671&pg=1&cpage=1",
       "publisher": "한성백제박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1671,7 +1417,7 @@
       "end": "2027-03-28",
       "source": "https://museum.seoul.go.kr/cgcm/board/NR_boardView.do?bbsCd=1002&seq=20261102161113083",
       "publisher": "청계천박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1692,7 +1438,7 @@
       "end": "2026-12-31",
       "source": "https://blog.naver.com/exp_space_hosu/224474314422",
       "publisher": "송파구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1713,7 +1459,7 @@
       "end": "2027-01-29",
       "source": "https://science.seoul.go.kr/special/special/read?menuId=67&progMstId=2422",
       "publisher": "서울시립과학관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1734,30 +1480,9 @@
       "end": "2027-02-28",
       "source": "https://www.seoul.go.kr/seoulgallery/www/bbs/view.do?key=2509020018&pstSn=881",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-b3bc741e18",
-      "kind": "event",
-      "names": {
-        "ko": "20세기 사진 거장전 - 빛, 시간을 멈추다"
-      },
-      "address": "서울특별시 중구 세종대로21길 30 (태평로1가)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "중구",
-      "lat": 37.567845,
-      "lng": 126.975896,
-      "start": "2026-11-20",
-      "end": "2027-03-28",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4101384",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -1776,7 +1501,7 @@
       "end": "2027-01-31",
       "source": "https://archivist.kr/exi?m=gov&i=1795472053",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1797,7 +1522,7 @@
       "end": "2027-03-14",
       "source": "https://www.caci.or.kr/product/ko/performance/2555",
       "publisher": "중구문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1818,7 +1543,7 @@
       "end": "2026-12-30",
       "source": "https://geumcheonlib.seoul.kr/geumcheonlib/uce/programDetail.do?headerId=&selfId=1090&INST_CD=INST0003&INST_GB=1&idxNo=3842",
       "publisher": "금천문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1839,7 +1564,7 @@
       "end": "2027-03-21",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607817",
       "publisher": "서울시립과학관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1860,7 +1585,7 @@
       "end": "2027-01-31",
       "source": "https://yfac.kr/main/site/ticket/page3.do?proc_type=view&tidx=544",
       "publisher": "양천문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1881,7 +1606,7 @@
       "end": "2027-02-28",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1902,28 +1627,7 @@
       "end": "2027-05-30",
       "source": "https://science.seoul.go.kr/special/special/read?menuId=67&progMstId=2438",
       "publisher": "서울시립과학관",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-57ffd5f530",
-      "kind": "festival",
-      "names": {
-        "ko": "[강서구] 2026 마곡위시빌리지"
-      },
-      "address": "서울 강서구 마곡문화거리(발산역 1번 출구 앞 광장)",
-      "place": "마곡문화거리(발산역 1번 출구 앞 광장)",
-      "sido": "서울",
-      "sigungu": "강서구",
-      "lat": 37.559182,
-      "lng": 126.83752,
-      "start": "2026-11-27",
-      "end": "2026-12-28",
-      "source": "https://www.instagram.com/p/Dfl-WZSEf9_/?img_index=2",
-      "publisher": "강서구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1944,7 +1648,7 @@
       "end": "2027-02-21",
       "source": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=DP&mmode=content&mpid=SBM0203000000&pid=23715",
       "publisher": "한성백제박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -1965,30 +1669,9 @@
       "end": "2027-01-24",
       "source": "https://nol.yanolja.com/ticket/products/26009842",
       "publisher": "국립극장",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-efb5d6c671",
-      "kind": "festival",
-      "names": {
-        "ko": "해운대 빛축제"
-      },
-      "address": "부산광역시 해운대구 중동 1411-14 구남로, 해운대해수욕장 일원",
-      "place": "",
-      "sido": "부산",
-      "sigungu": "해운대구",
-      "lat": 35.159206,
-      "lng": 129.161537,
-      "start": "2026-11-28",
-      "end": "2027-01-10",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2048902",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -2007,7 +1690,7 @@
       "end": "2027-01-14",
       "source": "https://www.artcenterlim.co.kr/programs/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175777368&t=board",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2028,30 +1711,9 @@
       "end": "2027-02-20",
       "source": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1496",
       "publisher": "성동문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-c445c11008",
-      "kind": "market",
-      "names": {
-        "ko": "2026 럭키칠곡 크리스마스 마켓"
-      },
-      "address": "경상북도 칠곡군 왜관읍 중앙로8길 10",
-      "place": "",
-      "sido": "경북",
-      "sigungu": "칠곡군",
-      "lat": 35.991893,
-      "lng": 128.400011,
-      "start": "2026-12-01",
-      "end": "2027-01-10",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4153641",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -2070,7 +1732,7 @@
       "end": "2026-12-31",
       "source": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=40&boardno=147&bbstopno=40&act=view&subno=",
       "publisher": "동대문디자인플라자(DDP)",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2091,7 +1753,7 @@
       "end": "2027-01-31",
       "source": "https://blog.nin.earth/2026/11/Seoul%20XR%20Festival.html",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2112,7 +1774,7 @@
       "end": "2026-12-30",
       "source": "https://www.jnfac.or.kr/art/edu/view/931",
       "publisher": "중랑문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2133,7 +1795,7 @@
       "end": "2026-12-31",
       "source": "https://www.instagram.com/p/DfmIfLNygOu/",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2154,7 +1816,7 @@
       "end": "2026-12-31",
       "source": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238737&manageCd=MB&searchTarget=&searchStatus=OPEN",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2175,7 +1837,7 @@
       "end": "2026-12-31",
       "source": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238729&manageCd=MB&searchTarget=&searchStatus=OPEN",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2196,7 +1858,7 @@
       "end": "2027-02-28",
       "source": "https://botanicpark.seoul.go.kr/front/board/newsView.do?sn=21161&searchCondition=&searchKeyword=&pageIndex=1",
       "publisher": "서울식물원",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2217,7 +1879,7 @@
       "end": "2026-12-31",
       "source": "https://www.sfac.or.kr/participation/sfac_program.do?pageIndex=1&eduMstSeq=38119&eduScheSeq=&mode=VIEW&mstStatus=&eduGubunSel=",
       "publisher": "서울문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2238,7 +1900,7 @@
       "end": "2026-12-31",
       "source": "https://litt.ly/artistcenter_songpa",
       "publisher": "송파구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2259,7 +1921,7 @@
       "end": "2026-12-31",
       "source": "https://www.eplib.or.kr/jslib/menu/10486/program/30113/curationDetail.do?currentPageNo=1&curationIdx=238563&manageCd=MB",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2280,7 +1942,7 @@
       "end": "2026-12-31",
       "source": "https://www.instagram.com/p/DgRlXV9EsTB/?img_index=1",
       "publisher": "중랑문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2301,7 +1963,7 @@
       "end": "2026-12-31",
       "source": "https://www.seoul.go.kr/seoulgallery/www/bbs/view.do?key=2509020018&pstSn=931",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2322,7 +1984,7 @@
       "end": "2026-12-31",
       "source": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13730",
       "publisher": "마포구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2343,7 +2005,7 @@
       "end": "2026-12-31",
       "source": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238736&manageCd=MB&searchTarget=&searchStatus=OPEN",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2364,7 +2026,7 @@
       "end": "2027-03-19",
       "source": "https://news.seoul.go.kr/culture/archives/535498?listPage=1",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2385,7 +2047,7 @@
       "end": "2027-03-19",
       "source": "https://news.seoul.go.kr/culture/archives/535473",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2406,7 +2068,7 @@
       "end": "2026-12-31",
       "source": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13767",
       "publisher": "마포구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2427,7 +2089,7 @@
       "end": "2026-12-31",
       "source": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238718&manageCd=MB&searchTarget=&searchStatus=OPEN",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2448,7 +2110,7 @@
       "end": "2027-06-27",
       "source": "https://museum.seoul.go.kr/www/board/NR_boardView.do?bbsCd=1002&q_exhSttus=next&seq=20261120192459446",
       "publisher": "서울역사박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2469,7 +2131,7 @@
       "end": "2027-01-30",
       "source": "https://archivist.kr/exi?m=gov&i=1797751478",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2490,7 +2152,7 @@
       "end": "2027-02-28",
       "source": "https://news.seoul.go.kr/culture/archives/535092",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2511,7 +2173,7 @@
       "end": "2027-01-31",
       "source": "https://www.geuntae.co.kr/Exhibit_Current/view/244",
       "publisher": "도봉구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2532,7 +2194,7 @@
       "end": "2026-12-31",
       "source": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238573&manageCd=MB&searchTarget=&searchStatus=OPEN",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2553,7 +2215,7 @@
       "end": "2026-12-31",
       "source": "https://www.gdfac.or.kr/product/ko/performance/258550",
       "publisher": "강동문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2574,7 +2236,7 @@
       "end": "2027-01-26",
       "source": "https://nol.yanolja.com/ticket/products/26006585",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2595,7 +2257,7 @@
       "end": "2027-01-11",
       "source": "https://ccasc.campaignus.me/program/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175754186&t=board",
       "publisher": "서울생활문화센터-체부",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2616,7 +2278,7 @@
       "end": "2026-12-31",
       "source": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13728",
       "publisher": "마포구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2637,30 +2299,9 @@
       "end": "2027-02-28",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1611868",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-c1537452e5",
-      "kind": "festival",
-      "names": {
-        "ko": "광복로 겨울빛 트리축제"
-      },
-      "address": "부산광역시 중구 광복로 72-1 (광복동2가) 부산 광복로, 광복중앙로 일원",
-      "place": "",
-      "sido": "부산",
-      "sigungu": "중구",
-      "lat": 35.098598,
-      "lng": 129.032711,
-      "start": "2026-12-04",
-      "end": "2027-01-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3576410",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -2679,7 +2320,7 @@
       "end": "2027-01-30",
       "source": "https://seouleoullim.or.kr/site/board/board-view?id=782&board_type=notice",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2700,7 +2341,7 @@
       "end": "2027-02-21",
       "source": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=ED&mmode=content&mpid=SBM0402000000&pid=23746",
       "publisher": "한성백제박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2721,30 +2362,9 @@
       "end": "2027-02-10",
       "source": "https://ggrappe.com/exhibitions/?bmode=view&idx=175956954&back_url=Lw%3D%3D&t=board&page=1",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-67fb75c7b2",
-      "kind": "festival",
-      "names": {
-        "ko": "양평빙송어축제"
-      },
-      "address": "경기도 양평군 곱다니길 55-2 봉상2리 일원",
-      "place": "",
-      "sido": "경기",
-      "sigungu": "양평군",
-      "lat": 37.514496,
-      "lng": 127.657393,
-      "start": "2026-12-05",
-      "end": "2027-03-07",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=1762432",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -2763,7 +2383,7 @@
       "end": "2026-12-31",
       "source": "https://www.jfac.or.kr/site/main/program/perf_all_list_view?pgIdx=2899",
       "publisher": "종로문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2784,7 +2404,7 @@
       "end": "2026-12-31",
       "source": "https://science.seoul.go.kr/sciEdu/experience/read?menuId=70&progMstId=2420",
       "publisher": "서울시립과학관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2805,7 +2425,7 @@
       "end": "2027-05-30",
       "source": "https://www.dbfac.or.kr/front/supportManageReq/supportManageView.do?miv_pageNo=10&miv_pageSize=6&total_cnt=&LISTOP=&mode=V&seq=1384",
       "publisher": "도봉문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2826,7 +2446,7 @@
       "end": "2026-12-29",
       "source": "https://archivist.kr/exi?m=gov&i=1797246990",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2847,7 +2467,7 @@
       "end": "2027-02-28",
       "source": "https://www.instagram.com/p/DgMt_XEpgAy/",
       "publisher": "서울책보고",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2868,7 +2488,7 @@
       "end": "2027-02-28",
       "source": "https://www.seoulbiennale.org/front/kor/news/notice/view.do?board_sn=181&searchCondition=&searchKeyword=&sBbs_group_code=B01",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2889,7 +2509,7 @@
       "end": "2027-01-30",
       "source": "https://www.doosangallery.com/kr/exhibitions/detail/239",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2910,7 +2530,7 @@
       "end": "2027-04-11",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1614453",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2931,7 +2551,7 @@
       "end": "2027-01-08",
       "source": "https://galleryplanet.co.kr/",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2952,7 +2572,7 @@
       "end": "2027-01-11",
       "source": "https://archivist.kr/exi?m=gov&i=1796816618",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2973,7 +2593,7 @@
       "end": "2026-12-31",
       "source": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1718",
       "publisher": "성동문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -2994,7 +2614,7 @@
       "end": "2026-12-31",
       "source": "https://hangang.seoul.go.kr/www/eventMng/detail.do?srchType=list&evntSn=497&mid=538",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3015,7 +2635,7 @@
       "end": "2027-03-21",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597141",
       "publisher": "서울시립북서울미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3036,10 +2656,9 @@
       "end": "2027-01-31",
       "source": "https://www.stolantern.com/",
       "publisher": "서울관광재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
-        "seoul-open-data",
-        "tour-api"
+        "seoul-open-data"
       ]
     },
     {
@@ -3058,10 +2677,9 @@
       "end": "2027-01-10",
       "source": "https://www.stolantern.com/",
       "publisher": "서울관광재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
-        "seoul-open-data",
-        "tour-api"
+        "seoul-open-data"
       ]
     },
     {
@@ -3080,10 +2698,9 @@
       "end": "2027-01-10",
       "source": "https://www.seoullightgwanghwamun.com/",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
-        "seoul-open-data",
-        "tour-api"
+        "seoul-open-data"
       ]
     },
     {
@@ -3102,30 +2719,9 @@
       "end": "2027-09-30",
       "source": "https://science.seoul.go.kr/RAIM/bbsctt/view.do?bbscttSn=2611180003&sc_bbsctt_field_sn=0009&sc_bbsctt_adit_iem_cn=%ED%98%84%EC%9E%AC&key=2304100017&sc_custom1=&pageIndex=1&orderBy=bbscttOrdr+desc",
       "publisher": "서울로봇인공지능과학관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-ba9144b15e",
-      "kind": "event",
-      "names": {
-        "ko": "청계천의 빛"
-      },
-      "address": "서울특별시 중구 태평로 1가 1 청계천 청계광장 일대",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "중구",
-      "lat": 37.569077,
-      "lng": 126.977599,
-      "start": "2026-12-11",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2785797",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -3144,7 +2740,7 @@
       "end": "2027-02-26",
       "source": "https://sema.seoul.go.kr/kr/whatson/education/detail?acadmyEeNo=1613637",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3165,7 +2761,7 @@
       "end": "2027-01-10",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38029&menuNo=200558",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3186,7 +2782,7 @@
       "end": "2027-01-03",
       "source": "https://www.instagram.com/p/Dg_etRzI4U7/",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3207,7 +2803,7 @@
       "end": "2027-02-21",
       "source": "https://museum.ep.go.kr/exhibit/special_scheduled.asp?page=v&seq=37",
       "publisher": "은평역사한옥박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3228,7 +2824,7 @@
       "end": "2027-01-31",
       "source": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/207",
       "publisher": "서울공예박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3249,7 +2845,7 @@
       "end": "2026-12-29",
       "source": "https://sema.seoul.go.kr/kr/whatson/education/detail?acadmyEeNo=1621116",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3270,7 +2866,7 @@
       "end": "2026-12-30",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37726&menuNo=200320#none",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3291,7 +2887,7 @@
       "end": "2027-02-13",
       "source": "https://archivist.kr/exi?m=gov&i=1797247510",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3312,7 +2908,7 @@
       "end": "2027-02-28",
       "source": "https://artbookbogo.kr/seoul/menu/10045/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=29008",
       "publisher": "서울아트책보고",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3333,7 +2929,7 @@
       "end": "2027-01-03",
       "source": "https://nol.yanolja.com/ticket/products/26016385",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3354,10 +2950,9 @@
       "end": "2026-12-31",
       "source": "https://ddp.or.kr/index.html?menuno=230&siteno=2&bbsno=800&boardno=16&bbstopno=800&act=view",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
-        "seoul-open-data",
-        "tour-api"
+        "seoul-open-data"
       ]
     },
     {
@@ -3376,30 +2971,9 @@
       "end": "2027-03-21",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-024d67116a",
-      "kind": "festival",
-      "names": {
-        "ko": "온천천 빛축제"
-      },
-      "address": "부산광역시 동래구 온천천로 151 (명륜동) 온천천(동래역 하부~수안초등학교 앞)",
-      "place": "",
-      "sido": "부산",
-      "sigungu": "동래구",
-      "lat": 35.20594,
-      "lng": 129.079017,
-      "start": "2026-12-18",
-      "end": "2027-02-10",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3434800",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -3418,7 +2992,7 @@
       "end": "2027-03-31",
       "source": "https://parks.seoul.go.kr/story/news/detailView.do?key=2604070028&bIdx=3893#n",
       "publisher": "서울의공원",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3439,7 +3013,7 @@
       "end": "2027-04-04",
       "source": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1616117",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3460,7 +3034,7 @@
       "end": "2027-04-11",
       "source": "https://www.caci.or.kr/product/ko/performance/2562",
       "publisher": "중구문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3481,30 +3055,9 @@
       "end": "2027-03-28",
       "source": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20261130195341129&ctgCd=&showSummaryYn=N",
       "publisher": "서울역사박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-9b439808c1",
-      "kind": "event",
-      "names": {
-        "ko": "《2026 ARKO LEAP》"
-      },
-      "address": "서울특별시 종로구 동숭길 3 (동숭동)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "종로구",
-      "lat": 37.580502,
-      "lng": 127.003256,
-      "start": "2026-12-18",
-      "end": "2027-02-14",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4127713",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -3523,7 +3076,7 @@
       "end": "2027-02-28",
       "source": "https://artbookbogo.kr/seoul/menu/10045/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=29364&cultureTypeCdArr=EXHB&searchCultureTypeCd=&searchOperStatusCd=VALID",
       "publisher": "서울아트책보고",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3544,7 +3097,7 @@
       "end": "2027-04-11",
       "source": "https://www.caci.or.kr/product/performance/2561",
       "publisher": "중구문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3569,34 +3122,13 @@
       "end": "2027-02-09",
       "source": "https://plaza.seoul.go.kr/archives/18954",
       "publisher": "서울특별시 서울광장",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "popup-stores",
         "seoul-open-data"
       ],
       "floor": "서울광장 · 시청역 5번 출구 앞",
       "hours": "Sun–Thu 10:00–21:30 / Fri–Sat 10:00–00:30"
-    },
-    {
-      "id": "evt-3d15c2e88e",
-      "kind": "festival",
-      "names": {
-        "ko": "함평 겨울빛축제"
-      },
-      "address": "전남광주통합특별시 함평군 함평읍 곤재로 27 함평엑스포공원 및 읍 시가지 일원",
-      "place": "",
-      "sido": "전남",
-      "sigungu": "함평군",
-      "lat": 35.056189,
-      "lng": 126.519949,
-      "start": "2026-12-18",
-      "end": "2026-12-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
     },
     {
       "id": "evt-4a9f133b65",
@@ -3614,7 +3146,7 @@
       "end": "2026-12-31",
       "source": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=241164&manageCd=MB&searchTarget=&searchStatus=OPEN",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3635,7 +3167,7 @@
       "end": "2027-01-09",
       "source": "https://omg-kr.com/morphmorph",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3656,7 +3188,7 @@
       "end": "2027-01-22",
       "source": "https://science.seoul.go.kr/sciEdu/experience/read?menuId=70&progMstId=2502",
       "publisher": "서울시립과학관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3677,7 +3209,7 @@
       "end": "2027-01-09",
       "source": "https://www.instagram.com/bepresentkorea/",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3698,7 +3230,7 @@
       "end": "2026-12-29",
       "source": "https://m.blog.naver.com/mir_gallery/224448254555",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3719,7 +3251,7 @@
       "end": "2026-12-31",
       "source": "https://www.instagram.com/relax_and_kick?lqvp=MWJwejUxNWdkdXF2YQ==",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3740,7 +3272,7 @@
       "end": "2027-01-31",
       "source": "https://store.kyobobook.co.kr/culture/art-space/894",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3761,7 +3293,7 @@
       "end": "2026-12-30",
       "source": "https://archivist.kr/exi?m=gov&i=1798266886",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3782,7 +3314,7 @@
       "end": "2027-01-24",
       "source": "https://blog.naver.com/goodnowon/224508196378",
       "publisher": "노원구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3803,7 +3335,7 @@
       "end": "2027-02-21",
       "source": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=DP&mmode=content&mpid=SBM0203000000&pid=23766",
       "publisher": "한성백제박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3824,30 +3356,9 @@
       "end": "2027-07-31",
       "source": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=DP&mmode=content&mpid=SBM0203000000&pid=23745",
       "publisher": "한성백제박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-6fee2dd817",
-      "kind": "event",
-      "names": {
-        "ko": "거제 K-푸드로드 92데이 - 삶겹로드"
-      },
-      "address": "경상남도 거제시 옥포로6길 16 (옥포동) 옥포 삼겹살 거리",
-      "place": "",
-      "sido": "경남",
-      "sigungu": "거제시",
-      "lat": 34.890776,
-      "lng": 128.695329,
-      "start": "2026-12-23",
-      "end": "2026-12-28",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4179229",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -3866,30 +3377,9 @@
       "end": "2027-01-03",
       "source": "https://archivist.kr/exi?m=gov&i=1797799574",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-3804d6add1",
-      "kind": "event",
-      "names": {
-        "ko": "2027 코리아그랜드세일"
-      },
-      "address": "서울특별시 중구 명동길 14 (명동2가)",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "중구",
-      "lat": 37.563412,
-      "lng": 126.982888,
-      "start": "2026-12-23",
-      "end": "2027-02-13",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2630385",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -3908,7 +3398,7 @@
       "end": "2027-01-03",
       "source": "https://www.instagram.com/p/Dg9t4viIo1n/",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -3929,72 +3419,9 @@
       "end": "2027-01-05",
       "source": "https://www.instagram.com/p/DhMWt-HTY-f/",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-209dc0c096",
-      "kind": "festival",
-      "names": {
-        "ko": "제천빨간오뎅축제"
-      },
-      "address": "충북 제천시 명동 68-5번지 제천예술의전당 부설주차장",
-      "place": "",
-      "sido": "충북",
-      "sigungu": "제천시",
-      "lat": 37.135388,
-      "lng": 128.208016,
-      "start": "2026-12-23",
-      "end": "2027-01-30",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3482014",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-e90c7e66fd",
-      "kind": "festival",
-      "names": {
-        "ko": "포천백운계곡 동장군축제"
-      },
-      "address": "경기도 포천시 이동면 포화로 259 백운계곡관광단지",
-      "place": "",
-      "sido": "경기",
-      "sigungu": "포천시",
-      "lat": 38.073479,
-      "lng": 127.412042,
-      "start": "2026-12-24",
-      "end": "2027-02-09",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2802702",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-1483efadba",
-      "kind": "event",
-      "names": {
-        "ko": "수성빛예술제"
-      },
-      "address": "대구광역시 수성구 무학로 112 (두산동) 수성못",
-      "place": "",
-      "sido": "대구",
-      "sigungu": "수성구",
-      "lat": 35.829375,
-      "lng": 128.620578,
-      "start": "2026-12-24",
-      "end": "2027-01-03",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2641128",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -4013,7 +3440,7 @@
       "end": "2027-01-10",
       "source": "https://www.instagram.com/p/DhRdeB7CEMd/?img_index=1",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4034,7 +3461,7 @@
       "end": "2026-12-30",
       "source": "https://galleryjiha.com/exhibitions/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176914954&t=board",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4055,7 +3482,7 @@
       "end": "2026-12-29",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37892&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4076,7 +3503,7 @@
       "end": "2026-12-30",
       "source": "https://artcenterlim.co.kr/programs/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176929680&t=board",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4097,7 +3524,7 @@
       "end": "2026-12-29",
       "source": "https://www.imhs.co.kr/event/sboard_read.html?seq=469&page=1",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4118,7 +3545,7 @@
       "end": "2026-12-29",
       "source": "https://www.gdfac.or.kr/product/ko/performance/258528",
       "publisher": "강동문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4139,7 +3566,7 @@
       "end": "2026-12-29",
       "source": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1720",
       "publisher": "성동문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4160,7 +3587,7 @@
       "end": "2026-12-30",
       "source": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=241474&manageCd=MB&searchTarget=&searchStatus=OPEN",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4181,7 +3608,7 @@
       "end": "2026-12-30",
       "source": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=241458&manageCd=MB&searchTarget=&searchStatus=OPEN",
       "publisher": "은평구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4202,7 +3629,7 @@
       "end": "2026-12-30",
       "source": "https://onoffmix.com/event/353838",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4223,7 +3650,7 @@
       "end": "2026-12-30",
       "source": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1707",
       "publisher": "성동문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4244,72 +3671,9 @@
       "end": "2026-12-30",
       "source": "https://www.imhs.co.kr/event/sboard_read.html?seq=470&page=1",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-ece8bb57a7",
-      "kind": "festival",
-      "names": {
-        "ko": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제"
-      },
-      "address": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
-      "place": "",
-      "sido": "강원",
-      "sigungu": "강릉시",
-      "lat": 37.805224,
-      "lng": 128.906746,
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=674023",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-880a63a2d8",
-      "kind": "event",
-      "names": {
-        "ko": "도민화합 새해맞이 타종식"
-      },
-      "address": "경상북도 영덕군 강구면 삼사리 185-1 삼사해상공원",
-      "place": "",
-      "sido": "경북",
-      "sigungu": "영덕군",
-      "lat": 36.348409,
-      "lng": 129.385779,
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4278637",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-634a5a2c80",
-      "kind": "event",
-      "names": {
-        "ko": "카운트다운 부산"
-      },
-      "address": "부산광역시 수영구 광안해변로 219 (광안동) 광안리해수욕장 일원",
-      "place": "",
-      "sido": "부산",
-      "sigungu": "수영구",
-      "lat": 35.153773,
-      "lng": 129.11852,
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2702333",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -4328,7 +3692,7 @@
       "end": "2027-01-01",
       "source": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=806&boardno=16&bbstopno=806&act=view&subno=",
       "publisher": "동대문디자인플라자(DDP)",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4349,7 +3713,7 @@
       "end": "2026-12-31",
       "source": "https://www.groove.kr/jamsession",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4370,177 +3734,9 @@
       "end": "2027-01-01",
       "source": "https://www.winta.co.kr/program-festivals#festival-3",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-cdd47c04f4",
-      "kind": "event",
-      "names": {
-        "ko": "간절곶 해맞이"
-      },
-      "address": "울산광역시 울주군 서생면 대송리 간절곶",
-      "place": "",
-      "sido": "울산",
-      "sigungu": "울주군",
-      "lat": 35.359132,
-      "lng": 129.36189,
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=141375",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-7ad52195f3",
-      "kind": "event",
-      "names": {
-        "ko": "여수향일암일출제"
-      },
-      "address": "전남광주통합특별시 여수시 돌산읍 향일암로 60 향일암 일출공원 및 대한불교조계종 향일암 일원",
-      "place": "",
-      "sido": "전남",
-      "sigungu": "여수시",
-      "lat": 34.593801,
-      "lng": 127.80298,
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=661446",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-b55203c69a",
-      "kind": "festival",
-      "names": {
-        "ko": "전주제야축제"
-      },
-      "address": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동) 전주시청 앞 노송광장",
-      "place": "",
-      "sido": "전북",
-      "sigungu": "전주시",
-      "lat": 35.824095,
-      "lng": 127.148044,
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2642299",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-d869185f15",
-      "kind": "event",
-      "names": {
-        "ko": "서천 마량진항 해넘이 해돋이 행사"
-      },
-      "address": "충청남도 서천군 서면 서인로 58",
-      "place": "",
-      "sido": "충남",
-      "sigungu": "서천군",
-      "lat": 36.129748,
-      "lng": 126.503686,
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=140682",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-1c28ca4c22",
-      "kind": "event",
-      "names": {
-        "ko": "장승포 신년해맞이 행사"
-      },
-      "address": "경상남도 거제시 신부로4길 40 (장승포동) 총명사 인근 몽돌개",
-      "place": "",
-      "sido": "경남",
-      "sigungu": "거제시",
-      "lat": 34.865233,
-      "lng": 128.732134,
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=909135",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-a93194028d",
-      "kind": "event",
-      "names": {
-        "ko": "감악산 해맞이 행사"
-      },
-      "address": "경상남도 거창군 신원면 덕산리 산57 감악산 정상",
-      "place": "",
-      "sido": "경남",
-      "sigungu": "거창군",
-      "lat": 35.591266,
-      "lng": 127.916414,
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=1506389",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-1d246c01a5",
-      "kind": "event",
-      "names": {
-        "ko": "2027 선양 맨몸마라톤"
-      },
-      "address": "대전광역시 유성구 대덕대로 480 (도룡동)",
-      "place": "",
-      "sido": "대전",
-      "sigungu": "유성구",
-      "lat": 36.376061,
-      "lng": 127.379754,
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3420072",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-2d9e0ed3fb",
-      "kind": "festival",
-      "names": {
-        "ko": "광진구 아차산 새해맞이 축제"
-      },
-      "address": "서울특별시 광진구 워커힐로 127 (광장동) 아차산 어울림 광장",
-      "place": "",
-      "sido": "서울",
-      "sigungu": "광진구",
-      "lat": 37.551897,
-      "lng": 127.101246,
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=674004",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -4559,7 +3755,7 @@
       "end": "2027-01-01",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37939&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4580,7 +3776,7 @@
       "end": "2027-01-31",
       "source": "https://litt.ly/artistcenter_songpa",
       "publisher": "송파구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4601,30 +3797,9 @@
       "end": "2027-01-01",
       "source": "https://www.gangseo.seoul.kr/munhwa/mh010205",
       "publisher": "강서구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-924ac40d0b",
-      "kind": "event",
-      "names": {
-        "ko": "스마일 완도 희망 해맞이 행사"
-      },
-      "address": "전남광주통합특별시 완도군 신지면 명사십리길 85-207 완토리니",
-      "place": "",
-      "sido": "전남",
-      "sigungu": "완도군",
-      "lat": 34.327937,
-      "lng": 126.815401,
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3444186",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -4643,7 +3818,7 @@
       "end": "2027-01-10",
       "source": "https://www.winta.co.kr/event-news-view?idx=25",
       "publisher": "서울시청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4664,7 +3839,7 @@
       "end": "2027-01-03",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37905&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4685,7 +3860,7 @@
       "end": "2027-01-30",
       "source": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13828",
       "publisher": "마포구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4706,7 +3881,7 @@
       "end": "2027-01-04",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37899&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4727,7 +3902,7 @@
       "end": "2027-01-29",
       "source": "https://www.jnfac.or.kr/art/edu/view/945",
       "publisher": "중랑문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4748,7 +3923,7 @@
       "end": "2027-01-23",
       "source": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=ED&mmode=content&mpid=SBM0402000000&pid=23783",
       "publisher": "한성백제박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4769,7 +3944,7 @@
       "end": "2027-02-04",
       "source": "https://www.instagram.com/p/DgbwWYQGCz-/?img_index=1",
       "publisher": "한양도성박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4790,7 +3965,7 @@
       "end": "2027-03-01",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37897&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4811,7 +3986,7 @@
       "end": "2027-01-06",
       "source": "https://sema.seoul.go.kr/kr/whatson/event/detail?evtNo=1630295",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4832,7 +4007,7 @@
       "end": "2027-01-07",
       "source": "https://artbookbogo.kr/seoul/menu/10024/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=29390",
       "publisher": "서울아트책보고",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -4853,51 +4028,9 @@
       "end": "2027-01-07",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=38028&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-a83c6cff30",
-      "kind": "festival",
-      "names": {
-        "ko": "평창송어축제"
-      },
-      "address": "강원특별자치도 평창군 진부면 경강로 3562 진부면 오대천 평창송어축제장",
-      "place": "",
-      "sido": "강원",
-      "sigungu": "평창군",
-      "lat": 37.63318,
-      "lng": 128.556991,
-      "start": "2027-01-08",
-      "end": "2027-02-09",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=386053",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-b39fd17e3c",
-      "kind": "festival",
-      "names": {
-        "ko": "홍천강 꽁꽁축제"
-      },
-      "address": "강원특별자치도 홍천군 홍천읍 갈마곡리 신장대리 85 홍천강변일원",
-      "place": "",
-      "sido": "강원",
-      "sigungu": "홍천군",
-      "lat": 37.688135,
-      "lng": 127.886729,
-      "start": "2027-01-08",
-      "end": "2027-01-24",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=1769697",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -4916,51 +4049,9 @@
       "end": "2027-01-08",
       "source": "https://sema.seoul.go.kr/kr/whatson/education/detail?acadmyEeNo=1626239",
       "publisher": "서울시립미술관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-097a493b60",
-      "kind": "festival",
-      "names": {
-        "ko": "얼음나라화천 산천어축제"
-      },
-      "address": "강원특별자치도 화천군 화천읍 산천어길 79 메인 축제장 - 화천천",
-      "place": "",
-      "sido": "강원",
-      "sigungu": "화천군",
-      "lat": 38.108729,
-      "lng": 127.711594,
-      "start": "2027-01-09",
-      "end": "2027-01-31",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=507599",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-829c3409f8",
-      "kind": "event",
-      "names": {
-        "ko": "코믹월드 341 일산"
-      },
-      "address": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
-      "place": "",
-      "sido": "경기",
-      "sigungu": "고양시",
-      "lat": 37.668933,
-      "lng": 126.745803,
-      "start": "2027-01-09",
-      "end": "2027-01-10",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3352452",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -4979,7 +4070,7 @@
       "end": "2027-03-11",
       "source": "https://ddp.or.kr/?menuno=228",
       "publisher": "서울디자인재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5000,7 +4091,7 @@
       "end": "2027-01-30",
       "source": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=42&boardno=147&bbstopno=42&act=view&subno=",
       "publisher": "동대문디자인플라자(DDP)",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5021,7 +4112,7 @@
       "end": "2027-01-09",
       "source": "https://www.seoulphil.or.kr/perf/view?perfNo=7675",
       "publisher": "서울시립교향악단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5042,7 +4133,7 @@
       "end": "2027-01-09",
       "source": "https://www.partita.co.kr/12455/?idx=1135",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5063,7 +4154,7 @@
       "end": "2027-01-23",
       "source": "https://doam.me/Academy_Program_Information/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175399418&t=board",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5084,7 +4175,7 @@
       "end": "2027-01-10",
       "source": "https://mplib.mapo.go.kr/sglib/MENU1200/PGM3021/lectureDetail.do?currentPageNo=1&lectureId=LEC0018134&searchLibraryCode=",
       "publisher": "마포구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5105,7 +4196,7 @@
       "end": "2027-01-10",
       "source": "https://blog.naver.com/tin6368/224501266524",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5126,7 +4217,7 @@
       "end": "2027-01-14",
       "source": "https://www.yookyoung.org/site/yookyoung/page/notice_detail.jsp?text_no=338",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5147,7 +4238,7 @@
       "end": "2027-01-26",
       "source": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118104647778357",
       "publisher": "서울생활사박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5168,7 +4259,7 @@
       "end": "2027-01-22",
       "source": "https://science.seoul.go.kr/sciEdu/experiment/read?menuId=71&progMstId=2440",
       "publisher": "서울시립과학관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5189,7 +4280,7 @@
       "end": "2027-03-27",
       "source": "https://www.sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35807&menuNo=500144",
       "publisher": "성북문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5210,7 +4301,7 @@
       "end": "2027-01-15",
       "source": "https://www.sdlib.or.kr/SD/edusat/view.do?edu_idx=2630",
       "publisher": "성동문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5231,7 +4322,7 @@
       "end": "2027-01-22",
       "source": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261208093048772565",
       "publisher": "서울생활사박물관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5252,7 +4343,7 @@
       "end": "2027-01-17",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37880&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5273,7 +4364,7 @@
       "end": "2027-02-10",
       "source": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13787",
       "publisher": "마포구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5294,7 +4385,7 @@
       "end": "2027-01-15",
       "source": "https://www.seoulphil.or.kr/perf/list",
       "publisher": "서울시립교향악단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5315,7 +4406,7 @@
       "end": "2027-01-14",
       "source": "https://nol.yanolja.com/ticket/products/26017773",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5336,7 +4427,7 @@
       "end": "2027-01-14",
       "source": "https://booking.naver.com/booking/5/bizes/1239947",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5357,7 +4448,7 @@
       "end": "2027-01-15",
       "source": "https://www.gbcf.or.kr/load.asp?subPage=110.View&page=1&idx=484",
       "publisher": "강북문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5378,30 +4469,9 @@
       "end": "2027-01-15",
       "source": "https://www.groove.kr/leejones",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-e4f67aa5b6",
-      "kind": "festival",
-      "names": {
-        "ko": "철원 한탄강 얼음트레킹 축제"
-      },
-      "address": "강원특별자치도 철원군 동송읍 장흥리 725 철원 한탄강 물윗길트레킹 코스 일원",
-      "place": "",
-      "sido": "강원",
-      "sigungu": "철원군",
-      "lat": 38.203445,
-      "lng": 127.270036,
-      "start": "2027-01-16",
-      "end": "2027-02-14",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=1882134",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -5420,7 +4490,7 @@
       "end": "2027-01-16",
       "source": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1719&page=2&p_kind=&s_idx=&s_keyword=&_csrf=969b3e59-0b87-4e07-9289-6e18e23083c5",
       "publisher": "성동문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5441,7 +4511,7 @@
       "end": "2027-01-17",
       "source": "https://sgtt.kr/program/detail/7414",
       "publisher": "서울남산국악당",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5462,7 +4532,7 @@
       "end": "2027-01-19",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37895&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5483,30 +4553,9 @@
       "end": "2027-01-20",
       "source": "https://www.gangnam.go.kr/office/gfac/board/gfac_perform05/94/view.do?mid=gfac_perform0101",
       "publisher": "강남문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-fe2b5ed1cb",
-      "kind": "festival",
-      "names": {
-        "ko": "겨울공주 군밤축제"
-      },
-      "address": "충청남도 공주시 금벽로 368 (신관동) 공주금강신관공원 및 미르섬",
-      "place": "",
-      "sido": "충남",
-      "sigungu": "공주시",
-      "lat": 36.470246,
-      "lng": 127.127539,
-      "start": "2027-01-20",
-      "end": "2027-01-24",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2531702",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -5525,7 +4574,7 @@
       "end": "2027-01-21",
       "source": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2736&page=1",
       "publisher": "마포문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5546,30 +4595,9 @@
       "end": "2027-03-20",
       "source": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37873&menuNo=200320",
       "publisher": "세종문화회관",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-c4f11059ec",
-      "kind": "festival",
-      "names": {
-        "ko": "상주곶감축제"
-      },
-      "address": "경상북도 상주시 삼백로 323 (복룡동) 태평성대 경상감영공원",
-      "place": "",
-      "sido": "경북",
-      "sigungu": "상주시",
-      "lat": 36.421428,
-      "lng": 128.179431,
-      "start": "2027-01-22",
-      "end": "2027-01-24",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3302537",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -5588,51 +4616,9 @@
       "end": "2027-01-22",
       "source": "https://booking.naver.com/booking/5/bizes/473478/items/8344038",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-59c834ec81",
-      "kind": "festival",
-      "names": {
-        "ko": "영동곶감축제"
-      },
-      "address": "충청북도 영동군 영동읍 영동천2길 1 영동천 하상주차장 일원",
-      "place": "",
-      "sido": "충북",
-      "sigungu": "영동군",
-      "lat": 36.173792,
-      "lng": 127.775469,
-      "start": "2027-01-22",
-      "end": "2027-01-24",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=650690",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
-      ]
-    },
-    {
-      "id": "evt-1a87d36131",
-      "kind": "festival",
-      "names": {
-        "ko": "무안겨울숭어축제"
-      },
-      "address": "전남광주통합특별시 무안군 해제면 해제중앙로 13 해제면 양간다리 수산시장 일원",
-      "place": "",
-      "sido": "전남",
-      "sigungu": "무안군",
-      "lat": 35.112554,
-      "lng": 126.294924,
-      "start": "2027-01-23",
-      "end": "2027-01-24",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4001518",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -5651,7 +4637,7 @@
       "end": "2027-01-27",
       "source": "https://www.sfac.or.kr/asa/edu/view.do?eduMstSeq=38186",
       "publisher": "서울문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5672,30 +4658,9 @@
       "end": "2027-12-23",
       "source": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13887",
       "publisher": "마포구청",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
-      ]
-    },
-    {
-      "id": "evt-906a682cd8",
-      "kind": "festival",
-      "names": {
-        "ko": "대관령눈꽃축제"
-      },
-      "address": "강원특별자치도 평창군 대관령로 135-9 (대관령면) 대관령면 송천일원",
-      "place": "",
-      "sido": "강원",
-      "sigungu": "평창군",
-      "lat": 37.672547,
-      "lng": 128.711022,
-      "start": "2027-01-29",
-      "end": "2027-02-09",
-      "source": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=391883",
-      "publisher": "한국관광공사 TourAPI",
-      "checkedAt": "2026-12-28",
-      "providers": [
-        "tour-api"
       ]
     },
     {
@@ -5714,7 +4679,7 @@
       "end": "2027-02-02",
       "source": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2744&page=1",
       "publisher": "마포문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5735,7 +4700,7 @@
       "end": "2027-02-28",
       "source": "https://www.instagram.com/amdaco/",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5756,7 +4721,7 @@
       "end": "2027-02-28",
       "source": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2735&page=1",
       "publisher": "마포문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5777,7 +4742,7 @@
       "end": "2027-02-14",
       "source": "https://www.ydpcf.or.kr/artexhibit/view.do?id=592",
       "publisher": "영등포문화재단",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5798,7 +4763,7 @@
       "end": "2027-03-20",
       "source": "https://nol.yanolja.com/ticket/products/26018036",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5819,7 +4784,7 @@
       "end": "2027-04-11",
       "source": "https://nol.yanolja.com/ticket/products/26017803",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5840,7 +4805,7 @@
       "end": "2027-05-25",
       "source": "https://nol.yanolja.com/ticket/products/26017994",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5861,7 +4826,7 @@
       "end": "2027-05-27",
       "source": "https://nol.yanolja.com/ticket/products/26018060",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5882,7 +4847,7 @@
       "end": "2027-07-01",
       "source": "https://nol.yanolja.com/ticket/products/26018037",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
@@ -5903,7 +4868,7 @@
       "end": "2027-07-04",
       "source": "https://nol.yanolja.com/ticket/products/26017959",
       "publisher": "기타",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-29",
       "providers": [
         "seoul-open-data"
       ]
